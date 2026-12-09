@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>姬路・岡山・神戶 櫻花小旅行 2027</title>
+<meta name="claude:search" content="A Traditional Chinese travel itinerary page for a six-day cherry blossom trip, 2027/4/6 to 4/11, through Himeji, Okayama and Kobe. It shows a departure countdown, two flight cards, a day-by-day timeline with date tabs and colored transport tags, hotel details, and tickable to-do and pre-departure checklists. Soft picture-book look with hand-drawn SVG scenes of Himeji Castle, cherry trees and a shinkansen. Also known as a trip planner, travel guidebook or 旅のしおり.">
+<meta name="description" content="2027/4/6–4/11 姬路、岡山、神戶六日櫻花小旅行：航班、每日行程、住宿、待辦與出發前清單。">
+<meta name="theme-color" content="#FFFCF6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=" js"</script>
+<style>
+:root{
+  --paper:#FFFCF6; --ink:#3E3A39; --soft:#6E6866; --line:#E4DCCD;
+  --coral:#F2A497; --yellow:#F6D27A; --sky:#A8D3E6; --green:#B9DAA5;
+  --coral-l:#FCE5E0; --yellow-l:#FCF1CF; --sky-l:#DDEEF6; --green-l:#E4F1DB;
+  --bw:3px; --r:28px; --nav:60px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;padding-top:var(--nav);background:var(--paper);color:var(--ink);
+  font-family:'Huninn','jf-openhuninn-2.1','PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif;
+  font-weight:400;font-synthesis:none;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+h1,h2,h3,h4,b,strong{font-weight:400}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+svg{display:block}
+svg *{vector-effect:non-scaling-stroke}
+:focus-visible{outline:3px dashed var(--ink);outline-offset:3px;border-radius:12px}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+.nb{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- SVG helpers ---------- */
+.o{stroke:var(--ink);stroke-width:3px;stroke-linejoin:round;stroke-linecap:round}
+.t{stroke:var(--ink);stroke-width:2px;stroke-linejoin:round;stroke-linecap:round}
+.nf{fill:none}
+.fp{fill:var(--paper)} .fc{fill:var(--coral)} .fy{fill:var(--yellow)} .fs{fill:var(--sky)} .fg{fill:var(--green)} .fi{fill:var(--ink)}
+.fcl{fill:var(--coral-l)} .fyl{fill:var(--yellow-l)} .fsl{fill:var(--sky-l)} .fgl{fill:var(--green-l)}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;inset:0 0 auto 0;height:var(--nav);z-index:60;background:var(--paper);border-bottom:var(--bw) solid var(--ink)}
+.nav-in{max-width:880px;height:100%;margin:0 auto;padding:0 12px;display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-size:17px;white-space:nowrap}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1;justify-content:flex-end;padding:4px 2px}
+.links::-webkit-scrollbar{display:none}
+.links a{white-space:nowrap;text-decoration:none;font-size:15px;line-height:1.4;padding:4px 11px;border:2.5px solid transparent;border-radius:999px}
+.links a[aria-current=true]{background:var(--yellow);border-color:var(--ink)}
+@media (max-width:460px){.brand span{display:none}.links{justify-content:space-between}.links a{padding:4px 9px;font-size:14px}}
+
+/* ---------- Generic ---------- */
+section{padding-top:46px;scroll-margin-top:calc(var(--nav) - 32px)}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-ico{flex:none;width:48px;height:48px;border:var(--bw) solid var(--ink);border-radius:16px;background:var(--c);display:grid;place-items:center}
+.sec-ico svg{width:30px;height:30px}
+.sec-head h2{font-size:26px;line-height:1.25}
+.kana{display:block;font-size:13px;color:var(--soft);letter-spacing:.1em}
+.card{position:relative;background:var(--paper);border:var(--bw) solid var(--ink);border-radius:var(--r)}
+.btn{display:inline-flex;align-items:center;gap:6px;border:var(--bw) solid var(--ink);border-radius:999px;background:var(--yellow);padding:2px 16px;font-size:15px;line-height:1.6;text-decoration:none;transition:transform .12s}
+.btn:active{transform:translateY(2px)}
+.btn.sky{background:var(--sky)} .btn.coral{background:var(--coral)} .btn.paper{background:var(--paper)} .btn.green{background:var(--green)}
+.btn.sm{font-size:13px;padding:0 12px;border-width:2.5px}
+.chip{display:inline-block;border:2.5px solid var(--ink);border-radius:999px;padding:0 12px;font-size:14px;line-height:1.7;background:var(--paper)}
+.tag{display:inline-block;border:2.5px solid var(--ink);border-radius:999px;padding:0 10px;font-size:13px;line-height:1.55;white-space:nowrap}
+.tag.air{background:var(--sky)} .tag.shin{background:var(--coral)} .tag.rail{background:var(--green)}
+.tag.bus,.tag.car{background:var(--yellow)} .tag.walk{background:var(--paper);border-style:dashed}
+
+/* ---------- Hero ---------- */
+#home{padding-top:20px}
+.hero-card{overflow:hidden;box-shadow:6px 7px 0 var(--yellow)}
+.hero-art svg{width:100%;height:auto;border-bottom:var(--bw) solid var(--ink)}
+.hero-body{padding:20px 16px 24px;text-align:center}
+.eyebrow{font-size:14px;color:var(--soft);letter-spacing:.06em}
+.hero-body h1{font-size:clamp(30px,9vw,48px);line-height:1.3;margin:6px 0 4px}
+.hl{box-shadow:inset 0 -.42em 0 var(--yellow);padding:0 .12em}
+.places{font-size:14px;color:var(--soft);margin-top:8px}
+.hero-chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.cd-label{margin-top:22px;font-size:15px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:8px auto 8px;max-width:420px}
+.cd[hidden]{display:none}
+.cd>div{border:var(--bw) solid var(--ink);border-radius:20px;padding:8px 2px 6px}
+.cd>div:nth-child(1){background:var(--coral)} .cd>div:nth-child(2){background:var(--yellow)}
+.cd>div:nth-child(3){background:var(--sky)} .cd>div:nth-child(4){background:var(--green)}
+.cd b{display:block;font-size:30px;line-height:1.15;font-variant-numeric:tabular-nums}
+.cd span{font-size:13px}
+.cd-msg{font-size:15px}
+
+/* ---------- Flights ---------- */
+.flights{display:grid;gap:20px}
+@media (min-width:700px){.flights{grid-template-columns:1fr 1fr}}
+.flight{overflow:hidden;box-shadow:5px 6px 0 var(--accent)}
+.flight-top{display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--accent);border-bottom:var(--bw) solid var(--ink)}
+.flight-top .dir{font-size:18px}
+.flight-top .date{font-size:15px;margin-left:auto}
+.flight-body{padding:18px 16px 16px}
+.route{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px}
+.pt .time{display:block;font-size:36px;line-height:1.1;font-variant-numeric:tabular-nums}
+.pt .code{display:block;font-size:15px;letter-spacing:.16em}
+.pt .city{display:block;font-size:13px;color:var(--soft);line-height:1.4}
+.pt.r{text-align:right}
+.path{position:relative;height:34px;min-width:50px}
+.path::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:3px dashed var(--ink)}
+.path svg{position:absolute;left:50%;top:50%;width:44px;height:30px;transform:translate(-50%,-50%);background:var(--paper);padding:0 4px}
+.dur{display:flex;justify-content:center;margin-top:10px}
+.facts{margin-top:14px;padding-top:12px;border-top:2px dashed var(--ink);font-size:14px}
+.facts li{position:relative;padding-left:20px}
+.facts li+li{margin-top:2px}
+.facts li::before,.notes li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border:2.5px solid var(--ink);border-radius:50%;background:var(--green)}
+.tz{margin-top:14px;font-size:13px;color:var(--soft);text-align:center}
+
+/* ---------- Itinerary ---------- */
+.legend{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-bottom:14px;font-size:13px;color:var(--soft)}
+.note-line{font-size:13px;color:var(--soft);margin-bottom:10px}
+.tabs-wrap{position:sticky;top:var(--nav);z-index:40;background:var(--paper);margin:0 -16px 16px;padding:10px 16px 8px;border-bottom:2px dashed var(--ink)}
+.tabs{display:flex;gap:7px;padding:2px 4px 6px 2px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 46px;border:var(--bw) solid var(--ink);border-radius:18px;background:var(--paper);padding:2px 2px 3px;text-align:center;line-height:1.25;transition:transform .12s}
+.tab small{display:block;font-size:10.5px;letter-spacing:.08em;color:var(--soft)}
+.tab .d{display:block;font-size:18px}
+.tab .w{display:block;font-size:12px;color:var(--soft)}
+.tab[aria-selected=true]{background:var(--c);box-shadow:3px 4px 0 var(--ink);transform:translateY(-2px)}
+.tab[aria-selected=true] small,.tab[aria-selected=true] .w{color:var(--ink)}
+.tab.today::after{content:"今天";display:block;font-size:10px;line-height:1.2;color:var(--ink)}
+.day{overflow:hidden;box-shadow:6px 7px 0 var(--c)}
+.day-head{display:flex;gap:14px;align-items:center;padding:16px;background:var(--c-l);border-bottom:var(--bw) solid var(--ink)}
+.day-art{flex:none;width:116px;height:96px;border:var(--bw) solid var(--ink);border-radius:22px;background:var(--paper);overflow:hidden}
+.day-art svg{width:100%;height:100%}
+.day-title h3{font-size:24px;line-height:1.3;margin:2px 0 6px;text-wrap:balance}
+.route-line{display:flex;flex-wrap:wrap;gap:2px 4px;align-items:center;font-size:13px;line-height:1.5}
+.route-line i{font-style:normal;color:var(--soft)}
+.stay{display:flex;gap:8px;align-items:center;padding:9px 16px;border-bottom:2px dashed var(--ink);font-size:14px}
+.stay svg{flex:none;width:22px;height:22px}
+.timeline{padding:20px 14px 4px 14px}
+.tl{position:relative;padding:0 0 14px 38px}
+.tl::before{content:"";position:absolute;left:11px;top:30px;bottom:-4px;border-left:3px dashed var(--ink)}
+.tl:last-child::before{display:none}
+.node{position:absolute;left:0;top:9px;width:26px;height:26px;border:var(--bw) solid var(--ink);border-radius:50%;background:var(--paper);display:grid;place-items:center}
+.node svg{width:14px;height:14px}
+.tl.must .node{background:var(--coral)}
+.tl-card{border:var(--bw) solid var(--ink);border-radius:20px;padding:9px 13px 11px;background:var(--paper)}
+.tl.must .tl-card{background:var(--coral-l);box-shadow:4px 5px 0 var(--coral)}
+.tl-row{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.time{font-size:18px;line-height:1.5;font-variant-numeric:tabular-nums}
+.time.fixed{background:var(--sky);border:2.5px solid var(--ink);border-radius:999px;padding:0 10px;font-size:17px}
+.must-badge{display:inline-flex;align-items:center;gap:3px;background:var(--coral);border:2.5px solid var(--ink);border-radius:999px;padding:0 10px 0 7px;font-size:13px;line-height:1.55;transform:rotate(-3deg)}
+.must-badge svg{width:12px;height:12px}
+.tl h4{font-size:17px;line-height:1.45;margin-top:3px}
+.tl p{font-size:14px;line-height:1.6;color:var(--soft);margin-top:3px}
+.tl .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tl .maplink{margin-top:8px}
+.ideas{display:grid;gap:10px;margin-top:10px}
+.idea{display:block;width:100%;text-align:left;border:var(--bw) dashed var(--ink);border-radius:18px;padding:9px 12px 10px;background:var(--paper)}
+.idea[aria-pressed=true]{border-style:solid;background:var(--sky-l);box-shadow:3px 4px 0 var(--sky)}
+.idea .it{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:16px}
+.idea .want{flex:none;font-size:12px;border:2px solid var(--ink);border-radius:999px;padding:0 9px;background:var(--paper);line-height:1.5}
+.idea[aria-pressed=true] .want{background:var(--coral)}
+.idea p{margin-top:2px}
+.day-nav{display:flex;justify-content:space-between;gap:10px;padding:8px 16px 18px}
+
+/* ---------- Hotels ---------- */
+.hotels{display:grid;gap:20px}
+@media (min-width:760px){.hotels{grid-template-columns:1fr 1fr}}
+.hotel{overflow:hidden;box-shadow:5px 6px 0 var(--c)}
+.hotel-top{display:flex;gap:12px;align-items:center;padding:14px 16px;background:var(--c-l);border-bottom:var(--bw) solid var(--ink)}
+.hotel-ico{flex:none;width:66px;height:66px;border:var(--bw) solid var(--ink);border-radius:20px;background:var(--paper)}
+.hotel-ico svg{width:100%;height:100%}
+.hotel h3{font-size:19px;line-height:1.4}
+.hotel .en{font-size:13px;color:var(--soft);line-height:1.5}
+.stay-badge{display:inline-block;margin-top:4px;border:2.5px solid var(--ink);border-radius:999px;padding:0 10px;font-size:13px;line-height:1.55;background:var(--c)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 16px 0}
+.cell{border:var(--bw) solid var(--ink);border-radius:18px;padding:6px 12px 8px;background:var(--paper)}
+.cell small{display:block;font-size:12px;color:var(--soft);line-height:1.5}
+.cell b{font-size:22px;line-height:1.3;font-variant-numeric:tabular-nums}
+.addr{padding:12px 16px 0;font-size:14px;line-height:1.6}
+.addr small{display:block;font-size:12px;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;padding:10px 16px 0}
+.notes{padding:14px 16px 16px;font-size:14px}
+.notes li{position:relative;padding-left:20px}
+.notes li+li{margin-top:3px}
+
+/* ---------- Checklists ---------- */
+.list-card{padding:16px 16px 14px;box-shadow:5px 6px 0 var(--c)}
+.prog{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.bar{flex:1;height:20px;border:var(--bw) solid var(--ink);border-radius:999px;overflow:hidden;background:var(--paper)}
+.bar i{display:block;height:100%;width:0;background:var(--c)}
+.bar i.has{border-right:var(--bw) solid var(--ink)}
+.count{font-size:15px;font-variant-numeric:tabular-nums;min-width:48px;text-align:right}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:9px 2px;border-bottom:2px dashed var(--line);cursor:pointer;position:relative}
+.chk input{position:absolute;opacity:0;width:26px;height:26px;margin:0;left:2px;top:9px;cursor:pointer}
+.box{flex:none;width:26px;height:26px;margin-top:1px;border:var(--bw) solid var(--ink);border-radius:9px;background:var(--paper);display:grid;place-items:center;transition:background .15s}
+.box::after{content:"";width:7px;height:13px;margin-top:-3px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg) scale(0);transition:transform .15s}
+.chk input:checked+.box{background:var(--c,var(--green))}
+.chk input:checked+.box::after{transform:rotate(45deg) scale(1)}
+.chk input:focus-visible+.box{outline:3px dashed var(--ink);outline-offset:3px}
+.chk .txt{flex:1;line-height:1.55;padding-top:2px}
+.chk input:checked~.txt{color:var(--soft);text-decoration:line-through;text-decoration-thickness:2px}
+.hint{display:inline-block;margin-left:6px;font-size:12px;border:2px solid var(--ink);border-radius:999px;padding:0 8px;background:var(--yellow-l);line-height:1.5;white-space:nowrap;text-decoration:none}
+.del{flex:none;width:28px;height:28px;border:2.5px solid var(--ink);border-radius:50%;font-size:16px;line-height:1;display:grid;place-items:center;margin-top:1px}
+.add{display:flex;gap:8px;margin-top:14px}
+.add input{flex:1;min-width:0;font:inherit;color:inherit;border:var(--bw) solid var(--ink);border-radius:999px;padding:3px 16px;background:var(--paper)}
+.add input::placeholder{color:var(--soft)}
+.grp{margin-top:14px}
+.grp-title{display:inline-block;background:var(--c);border:2.5px solid var(--ink);border-radius:999px;padding:0 14px;font-size:15px;line-height:1.7;margin-bottom:2px}
+.tools{display:flex;justify-content:flex-end;margin-top:12px}
+
+.foot{margin-top:56px;padding:0 16px 64px;text-align:center;color:var(--soft);font-size:13px}
+.foot svg{margin:0 auto 6px;width:220px;height:auto}
+.foot p+p{margin-top:2px}
+
+/* ---------- Motion ---------- */
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(16px)}}
+@keyframes fall{0%{transform:translate(0,-6px) rotate(0);opacity:0}12%{opacity:1}100%{transform:translate(-36px,250px) rotate(320deg);opacity:0}}
+@keyframes pop{0%{transform:translateY(6px);opacity:.4}100%{transform:none;opacity:1}}
+.plane-anim{animation:bob 4s ease-in-out infinite}
+.cloud{animation:drift 10s ease-in-out infinite}
+.petal{animation:fall 8s linear infinite}
+.day{animation:pop .25s ease-out}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.petal{display:none}}
+
+/* ---------- No-JavaScript fallback & print ---------- */
+html.js .static-day{display:none}
+html:not(.js) .tabs-wrap,html:not(.js) .day-nav,html:not(.js) .prog,html:not(.js) .add,html:not(.js) .tools,
+html:not(.js) .cd-label,html:not(.js) .cd,html:not(.js) .cd-msg,html:not(.js) .idea .want,html:not(.js) .ideas .note-line{display:none}
+html:not(.js) .static-day+.static-day{margin-top:34px}
+html:not(.js) .day{animation:none}
+@media print{.nav{display:none}body{padding-top:0}.tabs-wrap{position:static}.petal{display:none}}
+</style>
+</head>
+<body>
+
+<!-- Shared SVG parts -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="blob" d="M-46 18 C-66 18 -70 -8 -50 -14 C-58 -36 -26 -50 -8 -36 C2 -58 44 -52 46 -26 C68 -28 74 4 54 10 C66 26 46 40 28 30 C16 46 -14 44 -22 30 C-34 38 -54 32 -46 18 Z"/>
+    <path id="cloud" d="M12 40 C-2 40 -2 20 14 20 C14 6 36 2 44 16 C52 0 80 6 80 24 C96 22 100 40 84 40 Z"/>
+
+    <!-- cherry tree: origin = trunk base -->
+    <g id="sakura">
+      <path d="M-7 0 C-6 -30 -8 -52 -5 -84 L5 -84 C6 -52 8 -30 8 0 Z" class="fi"/>
+      <path d="M-4 -50 C-18 -60 -28 -70 -34 -86 M3 -62 C14 -72 24 -78 32 -92" class="o nf"/>
+      <use href="#blob" transform="translate(0 -108) scale(1.15)" class="fc o"/>
+      <g class="fcl">
+        <ellipse cx="-34" cy="-118" rx="6" ry="3.5"/><ellipse cx="-6" cy="-138" rx="6" ry="3.5"/>
+        <ellipse cx="30" cy="-126" rx="6" ry="3.5"/><ellipse cx="46" cy="-100" rx="5" ry="3"/>
+        <ellipse cx="-48" cy="-96" rx="5" ry="3"/><ellipse cx="10" cy="-98" rx="6" ry="3.5"/>
+        <ellipse cx="-20" cy="-90" rx="5" ry="3"/><ellipse cx="22" cy="-86" rx="5" ry="3"/>
+      </g>
+    </g>
+
+    <!-- Himeji Castle: origin = bottom centre -->
+    <g id="castle">
+      <rect x="-94" y="-86" width="30" height="36" class="fp o"/>
+      <path d="M-102 -86 H-56 L-66 -102 H-92 Z" class="fs o"/>
+      <rect x="-84" y="-72" width="8" height="11" rx="3" class="fi"/>
+      <rect x="64" y="-86" width="30" height="36" class="fp o"/>
+      <path d="M56 -86 H102 L92 -102 H66 Z" class="fs o"/>
+      <rect x="76" y="-72" width="8" height="11" rx="3" class="fi"/>
+      <path d="M-110 0 L110 0 L98 -50 L-98 -50 Z" class="fp o"/>
+      <path d="M-104 -17 H104 M-101 -34 H101 M-50 -50 V-34 M0 -50 V-34 M50 -50 V-34 M-75 -34 V-17 M-25 -34 V-17 M25 -34 V-17 M75 -34 V-17 M-52 -17 V0 M52 -17 V0 M-78 -17 V0 M78 -17 V0" class="t nf"/>
+      <path d="M-15 0 V-16 Q0 -30 15 -16 V0 Z" class="fi"/>
+      <rect x="-55" y="-88" width="110" height="38" class="fp o"/>
+      <rect x="-39" y="-77" width="9" height="12" rx="3" class="fi"/><rect x="30" y="-77" width="9" height="12" rx="3" class="fi"/>
+      <rect x="-4.5" y="-77" width="9" height="12" rx="3" class="fi"/>
+      <path d="M-70 -88 H70 L52 -104 H-52 Z" class="fs o"/>
+      <rect x="-46" y="-138" width="92" height="34" class="fp o"/>
+      <rect x="-35" y="-128" width="9" height="12" rx="3" class="fi"/><rect x="26" y="-128" width="9" height="12" rx="3" class="fi"/>
+      <path d="M-26 -88 Q-12 -92 0 -114 Q12 -92 26 -88 Z" class="fp o"/>
+      <path d="M-60 -138 H60 L42 -152 H-42 Z" class="fs o"/>
+      <rect x="-38" y="-182" width="76" height="30" class="fp o"/>
+      <rect x="-27" y="-173" width="9" height="12" rx="3" class="fi"/><rect x="18" y="-173" width="9" height="12" rx="3" class="fi"/>
+      <path d="M-50 -182 H50 L34 -194 H-34 Z" class="fs o"/>
+      <rect x="-31" y="-220" width="62" height="26" class="fp o"/>
+      <rect x="-22" y="-213" width="8" height="11" rx="3" class="fi"/><rect x="14" y="-213" width="8" height="11" rx="3" class="fi"/>
+      <path d="M-18 -182 Q-8 -186 0 -202 Q8 -186 18 -182 Z" class="fp o"/>
+      <path d="M-42 -220 H42 L28 -232 H-28 Z" class="fs o"/>
+      <rect x="-25" y="-254" width="50" height="22" class="fp o"/>
+      <rect x="-4" y="-248" width="8" height="11" rx="3" class="fi"/>
+      <path d="M-38 -254 H38 L20 -278 H-20 Z" class="fs o"/>
+      <circle cx="-22" cy="-282" r="4.5" class="fy o"/><circle cx="22" cy="-282" r="4.5" class="fy o"/>
+    </g>
+
+    <!-- plane (side view), origin = centre -->
+    <g id="plane">
+      <path d="M-52 -4 L-64 -38 L-42 -38 L-26 -14 Z" class="fc o"/>
+      <path d="M-56 -4 C-56 -16 -30 -20 0 -20 L34 -20 C52 -20 64 -10 64 0 C64 10 52 16 34 16 L-30 16 C-48 16 -56 8 -56 -4 Z" class="fp o"/>
+      <path d="M-46 7 H46" stroke="#F2A497" stroke-width="5" stroke-linecap="round" fill="none" style="vector-effect:none"/>
+      <path d="M-6 8 L-32 38 L-12 38 L24 9 Z" class="fs o"/>
+      <circle cx="-28" cy="-6" r="3.5" class="fs t"/><circle cx="-14" cy="-6" r="3.5" class="fs t"/><circle cx="0" cy="-6" r="3.5" class="fs t"/><circle cx="14" cy="-6" r="3.5" class="fs t"/>
+      <path d="M36 -15 C47 -15 55 -10 58 -4 H36 Z" class="fs t"/>
+    </g>
+  </defs>
+</svg>
+
+<!-- Nav -->
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#home" aria-label="回到首頁">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+        <g transform="translate(16 16)">
+          <g class="fc t"><ellipse cx="0" cy="-8" rx="5.5" ry="7.5"/><ellipse cx="0" cy="-8" rx="5.5" ry="7.5" transform="rotate(72)"/><ellipse cx="0" cy="-8" rx="5.5" ry="7.5" transform="rotate(144)"/><ellipse cx="0" cy="-8" rx="5.5" ry="7.5" transform="rotate(216)"/><ellipse cx="0" cy="-8" rx="5.5" ry="7.5" transform="rotate(288)"/></g>
+          <circle r="3" class="fy t"/>
+        </g>
+      </svg>
+      <span>櫻花小旅行</span>
+    </a>
+    <nav class="links" id="links" aria-label="頁面選單">
+      <a href="#home">首頁</a><a href="#flight">航班</a><a href="#itinerary">行程</a><a href="#stay">住宿</a><a href="#todo">待辦</a><a href="#prep">出發前</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ================= HOME ================= -->
+<section id="home" aria-label="首頁">
+  <div class="card hero-card">
+    <div class="hero-art">
+      <svg viewBox="0 0 640 380" role="img" aria-label="繪本風插圖：姬路城、盛開的櫻花、飛機與新幹線">
+        <rect width="640" height="380" class="fsl"/>
+        <!-- sun -->
+        <g transform="translate(100 92)">
+          <path d="M46 0H58 M32.5 32.5L41 41 M0 46V58 M-32.5 32.5L-41 41 M-46 0H-58 M-32.5 -32.5L-41 -41 M0 -46V-58 M32.5 -32.5L41 -41" class="t nf"/>
+          <circle r="34" class="fy o"/>
+        </g>
+        <!-- clouds -->
+        <g transform="translate(196 34)"><g class="cloud"><use href="#cloud" class="fp o"/></g></g>
+        <g transform="translate(430 150) scale(.8)"><g class="cloud" style="animation-delay:-3s"><use href="#cloud" class="fp o"/></g></g>
+        <g transform="translate(34 178) scale(.7)"><g class="cloud" style="animation-delay:-6s"><use href="#cloud" class="fp o"/></g></g>
+        <!-- plane -->
+        <g transform="translate(520 74) rotate(-8) scale(.85)">
+          <path d="M-190 40 C-160 14 -140 54 -108 26 C-92 12 -84 24 -74 18" class="t nf" style="stroke-dasharray:2 10"/>
+          <g class="plane-anim"><use href="#plane"/></g>
+        </g>
+        <!-- far hills -->
+        <path d="M-10 300 C50 250 120 246 190 290 C250 256 330 250 400 286 C470 252 560 250 650 296 V380 H-10 Z" class="fgl o"/>
+        <!-- castle -->
+        <use href="#castle" transform="translate(350 300) scale(.72)"/>
+        <!-- castle hill -->
+        <path d="M100 352 C180 308 250 298 300 296 H400 C450 298 520 308 600 352 Z" class="fg o"/>
+        <!-- trees -->
+        <use href="#sakura" transform="translate(142 336) scale(.88)"/>
+        <use href="#sakura" transform="translate(548 338) scale(.95)"/>
+        <use href="#sakura" transform="translate(246 312) scale(.5)"/>
+        <use href="#sakura" transform="translate(456 312) scale(.56)"/>
+        <!-- ground + rail -->
+        <path d="M0 326 H640 V380 H0 Z" class="fg"/>
+        <path d="M0 326 H640 M0 352 H640" class="o nf"/>
+        <path d="M0 366 H640" class="o nf" style="stroke-dasharray:3 13"/>
+        <!-- shinkansen -->
+        <g>
+          <path d="M8 322 H30 M0 332 H30 M10 342 H30" class="t nf"/>
+          <rect x="40" y="318" width="126" height="30" rx="9" class="fp o"/>
+          <rect x="172" y="318" width="126" height="30" rx="5" class="fp o"/>
+          <path id="nose" d="M304 318 H384 C412 318 438 330 462 348 H304 Z" class="fp o"/>
+          <clipPath id="noseclip"><path d="M304 318 H384 C412 318 438 330 462 348 H304 Z"/></clipPath>
+          <g clip-path="url(#noseclip)"><rect x="300" y="338" width="170" height="7" class="fs"/></g>
+          <g clip-path="inset(0)"><rect x="42" y="338" width="122" height="7" class="fs"/><rect x="174" y="338" width="122" height="7" class="fs"/></g>
+          <g class="fs t">
+            <rect x="54" y="324" width="16" height="10" rx="3"/><rect x="82" y="324" width="16" height="10" rx="3"/><rect x="110" y="324" width="16" height="10" rx="3"/><rect x="138" y="324" width="16" height="10" rx="3"/>
+            <rect x="186" y="324" width="16" height="10" rx="3"/><rect x="214" y="324" width="16" height="10" rx="3"/><rect x="242" y="324" width="16" height="10" rx="3"/><rect x="270" y="324" width="16" height="10" rx="3"/>
+            <rect x="318" y="324" width="16" height="10" rx="3"/><rect x="346" y="324" width="16" height="10" rx="3"/>
+            <path d="M376 323 C394 323 408 328 420 337 H376 Z"/>
+          </g>
+        </g>
+        <!-- petals -->
+        <g class="fcl t">
+          <g transform="translate(70 20)"><ellipse class="petal" rx="6" ry="3.5" style="animation-delay:-1s"/></g>
+          <g transform="translate(190 40)"><ellipse class="petal" rx="6" ry="3.5" style="animation-delay:-4s"/></g>
+          <g transform="translate(300 10)"><ellipse class="petal" rx="6" ry="3.5" style="animation-delay:-2.5s"/></g>
+          <g transform="translate(410 30)"><ellipse class="petal" rx="6" ry="3.5" style="animation-delay:-6s"/></g>
+          <g transform="translate(560 24)"><ellipse class="petal" rx="6" ry="3.5" style="animation-delay:-3.4s"/></g>
+          <g transform="translate(620 60)"><ellipse class="petal" rx="6" ry="3.5" style="animation-delay:-5.2s"/></g>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-body">
+      <p class="eyebrow">2027.04.06 (二) — 04.11 (日)</p>
+      <h1>姬路・岡山・神戶<br><span class="hl">六日櫻花小旅行</span></h1>
+      <p class="places"><span class="nb">姬路城</span>・<span class="nb">後樂園</span>・<span class="nb">倉敷美觀</span>・<span class="nb">北野異人館</span>・<span class="nb">明石海峽大橋</span></p>
+      <div class="hero-chips"><span class="chip" style="background:var(--coral)">6 天 5 夜</span><span class="chip" style="background:var(--green)">3 座城市</span><span class="chip" style="background:var(--sky)">含 1 天自駕</span></div>
+      <p class="cd-label" id="cd-label">距離出發還有</p>
+      <div class="cd" id="cd" aria-live="off">
+        <div><b id="cd-d">--</b><span>天</span></div>
+        <div><b id="cd-h">--</b><span>小時</span></div>
+        <div><b id="cd-m">--</b><span>分</span></div>
+        <div><b id="cd-s">--</b><span>秒</span></div>
+      </div>
+      <p class="cd-msg" id="cd-msg"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FLIGHT ================= -->
+<section id="flight" aria-labelledby="h-flight">
+  <div class="sec-head">
+    <span class="sec-ico" style="--c:var(--sky)">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 14.5 L10 12.5 L26 12.5 Q30 12.5 30 14.5 Q30 16.5 26 16.5 L10 16.5 Z M14 12.5 L10 3 L14 3 L22 12.5 Z M14 16.5 L10 26 L14 26 L22 16.5 Z M6 12.5 L3 7 L6 7 L9 12.5 Z M6 16.5 L3 22 L6 22 L9 16.5 Z" transform="translate(-1 1)" class="fp t"/></svg>
+    </span>
+    <h2 id="h-flight">航班<span class="kana">フライト</span></h2>
+  </div>
+
+  <div class="flights">
+    <article class="card flight" style="--accent:var(--coral)">
+      <div class="flight-top"><span class="dir">去程</span><span class="date">2027/4/6 (二)</span></div>
+      <div class="flight-body">
+        <div class="route">
+          <div class="pt"><b class="time">08:15</b><span class="code">KHH</span><span class="city">高雄小港</span></div>
+          <div class="path"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 14.5 L8 12.5 L26 12.5 Q30 12.5 30 14.5 Q30 16.5 26 16.5 L8 16.5 Z M13 12.5 L9 3 L13 3 L21 12.5 Z M13 16.5 L9 26 L13 26 L21 16.5 Z M5 12.5 L3 7 L6 7 L8 12.5 Z M5 16.5 L3 22 L6 22 L8 16.5 Z" transform="translate(0 1)" class="fp t"/></svg></div>
+          <div class="pt r"><b class="time">12:15</b><span class="code">UKB</span><span class="city">神戶機場</span></div>
+        </div>
+        <div class="dur"><span class="chip" style="background:var(--yellow)">飛行約 3 小時</span></div>
+        <ul class="facts">
+          <li>建議 06:15 前到高雄小港機場報到</li>
+          <li>抵達後：入境、領行李，再搭 Port Liner 往三宮（約 18 分）</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card flight" style="--accent:var(--sky)">
+      <div class="flight-top"><span class="dir">回程</span><span class="date">2027/4/11 (日)</span></div>
+      <div class="flight-body">
+        <div class="route">
+          <div class="pt"><b class="time">13:15</b><span class="code">UKB</span><span class="city">神戶機場</span></div>
+          <div class="path"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 14.5 L8 12.5 L26 12.5 Q30 12.5 30 14.5 Q30 16.5 26 16.5 L8 16.5 Z M13 12.5 L9 3 L13 3 L21 12.5 Z M13 16.5 L9 26 L13 26 L21 16.5 Z M5 12.5 L3 7 L6 7 L8 12.5 Z M5 16.5 L3 22 L6 22 L8 16.5 Z" transform="translate(0 1)" class="fp t"/></svg></div>
+          <div class="pt r"><b class="time">15:30</b><span class="code">KHH</span><span class="city">高雄小港</span></div>
+        </div>
+        <div class="dur"><span class="chip" style="background:var(--yellow)">飛行約 3 小時 15 分</span></div>
+        <ul class="facts">
+          <li>建議 11:15 前到神戶機場報到</li>
+          <li>從三宮搭 Port Liner 約 18 分，10:00 前後出發比較從容</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+  <p class="tz">所有時間皆為當地時間，日本比台灣快 1 小時。</p>
+</section>
+
+<!-- ================= ITINERARY ================= -->
+<section id="itinerary" aria-labelledby="h-it">
+  <div class="sec-head">
+    <span class="sec-ico" style="--c:var(--green)">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29 C16 29 6 19 6 12 a10 10 0 0 1 20 0 C26 19 16 29 16 29 Z" class="fp t"/><circle cx="16" cy="12" r="3.5" class="fc t"/></svg>
+    </span>
+    <h2 id="h-it">每日行程<span class="kana">旅のしおり</span></h2>
+  </div>
+
+  <div class="legend" aria-label="交通標籤說明">
+    <span>交通標籤</span>
+    <span class="tag air">飛機</span><span class="tag shin">新幹線</span><span class="tag rail">JR・電車</span><span class="tag bus">巴士・自駕</span><span class="tag walk">步行</span>
+  </div>
+  <p class="note-line">除了航班（藍色時間），其餘時間都是推估的參考，可以自己調整。</p>
+
+  <div class="tabs-wrap"><div class="tabs" id="tabs" role="tablist" aria-label="選擇日期"></div></div>
+  <div id="panel" role="tabpanel" aria-live="polite"><div class="static-day"><article class="card day" style="--c:var(--coral);--c-l:var(--coral-l)"><div class="day-head"><div class="day-art" style="background:var(--coral-l)"><svg viewBox="0 0 160 120" role="img" aria-label="姬路城與櫻花"><g class="cloud"><use href="#cloud" transform="translate(6 8) scale(.5)" class="fp o"></use></g><use href="#castle" transform="translate(80 108) scale(.36)"></use><use href="#sakura" transform="translate(22 112) scale(.34)"></use><use href="#sakura" transform="translate(140 112) scale(.3)"></use><path d="M0 108 H160 V120 H0 Z" class="fg"></path><path d="M0 108 H160" class="o nf"></path></svg></div><div class="day-title"><p class="eyebrow">DAY 1 ・ 4/6 (二)</p><h3>白鷺城初見面</h3><div class="route-line"><span class="nb"><span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">神戶機場</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">姬路車站</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">姬路城</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">岡山</span></span></div></div></div><div class="stay"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 L16 5 L28 15 V27 H4 Z" class="fp t"></path><rect x="13" y="17" width="7" height="10" rx="2" class="fc t"></rect></svg><span>ラディアントイン岡山駅西口・第 1 晚</span></div><ol class="timeline"><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time fixed">08:15</span></div><h4>高雄小港機場起飛</h4><div class="tags"><span class="tag air">飛機</span></div><p>飛往神戶機場（UKB），飛行約 3 小時。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time fixed">12:15</span></div><h4>抵達神戶機場</h4><div class="tags"><span class="tag air">飛機</span></div><p>入境審查、領行李。出發前先填好 Visit Japan Web 會快很多。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">13:30</span></div><h4>神戶機場 → 三宮</h4><div class="tags"><span class="tag rail">Port Liner</span></div><p>無人駕駛電車，約 18 分鐘、¥340。順便處理 IC 卡。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">14:00</span></div><h4>三宮 → 姬路車站</h4><div class="tags"><span class="tag rail">JR 新快速</span></div><p>約 40 分鐘。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">15:00</span></div><h4>姬路車站 → 姬路城</h4><div class="tags"><span class="tag walk">步行</span><span class="tag bus">巴士</span></div><p>沿大手前通直走約 20 分鐘；累了可搭巴士到「大手門前」再走約 5 分。</p></div></li><li class="tl must"><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg></span><div class="tl-card"><div class="tl-row"><span class="time">15:30</span><span class="must-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg>必去</span></div><h4>姬路城</h4><div class="tags"><span class="tag walk">步行</span></div><p>世界遺產「白鷺城」。開放 9:00–17:00、最後入城 16:00，所以先進天守，外觀與西之丸庭園的櫻花留到最後拍。入城費 2026/3 起調整，以官網為準。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A7%AB%E8%B7%AF%E5%9F%8E">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">17:30</span></div><h4>姬路 → 岡山</h4><div class="tags"><span class="tag shin">新幹線</span><span class="tag rail">JR 在來線</span></div><p>新幹線約 30 分，在來線較久但較省，二選一。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">19:00</span></div><h4>入住 ラディアントイン岡山駅西口</h4><div class="tags"><span class="tag walk">步行</span></div><p>岡山站步行約 6 分。無櫃檯、自助入住，記得事先聯絡飯店。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A9%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3%E3%83%88%E3%82%A4%E3%83%B3%E5%B2%A1%E5%B1%B1%E9%A7%85%E8%A5%BF%E5%8F%A3">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">晚上</span></div><h4>奉還町商店街吃晚餐</h4><p>離飯店步行約 4 分。岡山名物可以試試散壽司（ばらずし）。</p></div></li></ol><div class="day-nav"><span></span><button class="btn" type="button" data-go="1">4/7 →</button></div></article></div><div class="static-day"><article class="card day" style="--c:var(--yellow);--c-l:var(--yellow-l)"><div class="day-head"><div class="day-art" style="background:var(--yellow-l)"><svg viewBox="0 0 160 120" role="img" aria-label="倉敷川畔的白壁倉屋與小船"><rect x="8" y="46" width="72" height="46" class="fp o"></rect><rect x="8" y="68" width="72" height="24" class="fsl"></rect><path d="M8 68 H80 M8 76 H80 M8 84 H80 M20 68 V92 M32 68 V92 M44 68 V92 M56 68 V92 M68 68 V92" class="t nf" style="stroke-width:1.5px"></path><rect x="20" y="52" width="14" height="12" rx="2" class="fy t"></rect><rect x="50" y="52" width="14" height="12" rx="2" class="fy t"></rect><path d="M2 48 H86 L72 28 H16 Z" class="fc o"></path><path d="M128 90 C130 70 128 56 124 44" class="o nf"></path><use href="#blob" transform="translate(126 40) scale(.5)" class="fg o"></use><path d="M106 44 C102 60 104 74 108 84 M114 52 C111 66 113 78 116 88 M138 52 C142 66 140 78 137 88 M146 44 C151 60 148 74 146 84" class="t nf"></path><path d="M0 94 H160 V120 H0 Z" class="fs o"></path><path d="M10 104 q6 -4 12 0 t12 0 M118 108 q6 -4 12 0 t12 0" class="t nf"></path><path d="M46 100 H112 L104 110 Q80 114 56 110 Z" class="fy o"></path><rect x="76" y="88" width="10" height="12" rx="3" class="fc t"></rect><circle cx="81" cy="82" r="6" class="fp o"></circle><path d="M75 79 H87 L81 74 Z" class="fy t"></path><ellipse cx="100" cy="20" rx="5" ry="3" class="fcl t"></ellipse><ellipse cx="58" cy="14" rx="5" ry="3" class="fcl t"></ellipse></svg></div><div class="day-title"><p class="eyebrow">DAY 2 ・ 4/7 (三)</p><h3>烏城、名園與白壁老街</h3><div class="route-line"><span class="nb"><span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">岡山城</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">後樂園</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">倉敷美觀</span></span></div></div></div><div class="stay"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 L16 5 L28 15 V27 H4 Z" class="fp t"></path><rect x="13" y="17" width="7" height="10" rx="2" class="fc t"></rect></svg><span>ラディアントイン岡山駅西口・第 2 晚</span></div><ol class="timeline"><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">09:00</span></div><h4>岡山站 → 岡山城</h4><div class="tags"><span class="tag bus">路面電車</span><span class="tag walk">步行</span></div><p>搭路面電車到「城下」站，再步行約 10 分。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">09:30</span></div><h4>岡山城（烏城）</h4><p>黑色外牆的「烏城」，9:00–17:30（最後入館 17:00）。與後樂園有共通券，約 ¥800。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B2%A1%E5%B1%B1%E5%9F%8E">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">11:00</span></div><h4>月見橋 → 後樂園</h4><div class="tags"><span class="tag walk">步行</span></div><p>過月見橋就是後樂園，從岡山城走過去很近。</p></div></li><li class="tl must"><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg></span><div class="tl-card"><div class="tl-row"><span class="time">11:15</span><span class="must-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg>必去</span></div><h4>岡山後樂園</h4><p>日本三名園之一。3/20–9/30 開放 7:30–18:00（最後入園 17:45），櫻花約 3 月下旬到 4 月上旬。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B2%A1%E5%B1%B1%E5%BE%8C%E6%A5%BD%E5%9C%92">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">13:00</span></div><h4>回岡山站午餐</h4><div class="tags"><span class="tag bus">巴士／路面電車</span></div><p>站前吃完再出發去倉敷。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">14:15</span></div><h4>岡山 → 倉敷</h4><div class="tags"><span class="tag rail">JR 山陽本線</span></div><p>約 17 分鐘、¥320。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">14:45</span></div><h4>倉敷站 → 美觀地區</h4><div class="tags"><span class="tag walk">步行</span></div><p>步行約 15 分鐘。</p></div></li><li class="tl must"><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg></span><div class="tl-card"><div class="tl-row"><span class="time">15:15</span><span class="must-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg>必去</span></div><h4>倉敷美觀地區</h4><p>白壁倉屋、柳樹和倉敷川，可以坐川舟。大原美術館 9:00–17:00（最後入館 16:30），週一休館，4/7 是週三有開。傍晚店家陸續打烊，想逛的先排前面。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">17:30</span></div><h4>倉敷 → 岡山</h4><div class="tags"><span class="tag rail">JR</span></div><p>回程一樣約 17 分鐘。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">晚上</span></div><h4>岡山站周邊晚餐</h4><p>自由安排。</p></div></li></ol><div class="day-nav"><button class="btn paper" type="button" data-go="0">← 4/6</button><button class="btn" type="button" data-go="2">4/8 →</button></div></article></div><div class="static-day"><article class="card day" style="--c:var(--sky);--c-l:var(--sky-l)"><div class="day-head"><div class="day-art" style="background:var(--sky-l)"><svg viewBox="0 0 160 120" role="img" aria-label="路標：還沒決定去哪裡"><g class="cloud"><use href="#cloud" transform="translate(98 8) scale(.5)" class="fsl o"></use></g><rect x="75" y="26" width="10" height="82" class="fy o"></rect><path d="M85 34 H122 L134 42 L122 50 H85 Z" class="fc o"></path><path d="M75 56 H40 L28 64 L40 72 H75 Z" class="fg o"></path><path d="M85 78 H116 L126 85 L116 92 H85 Z" class="fs o"></path><circle cx="38" cy="26" r="15" class="fp o"></circle><path d="M44 38 L52 46 L50 32" class="fp o"></path><text x="38" y="34" text-anchor="middle" font-size="22" fill="#3E3A39">?</text><path d="M0 108 H160 V120 H0 Z" class="fg"></path><path d="M0 108 H160" class="o nf"></path></svg></div><div class="day-title"><p class="eyebrow">DAY 3 ・ 4/8 (四)</p><h3>還沒決定的一天</h3><div class="route-line"><span class="nb"><span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">待定</span></span></div></div></div><div class="stay"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 L16 5 L28 15 V27 H4 Z" class="fp t"></path><rect x="13" y="17" width="7" height="10" rx="2" class="fc t"></rect></svg><span>ラディアントイン岡山駅西口・第 3 晚</span></div><ol class="timeline"><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">全天</span></div><h4>待定</h4><p>連續第 3 晚住岡山，行李不用搬。從下面三個點子選一個，或之後再補上你的安排。</p></div></li></ol><div class="ideas" style="padding:0 16px 16px"><p class="note-line" style="margin:6px 0 0">候補點子，點一下標示「想去」：</p><button type="button" class="idea" data-idea="i-naoshima" aria-pressed="false"><span class="it"><span>直島（藝術之島）</span><span class="want">想去？</span></span><p>JR 到宇野，再搭渡輪過海。建議排整天，地中美術館等熱門館需要事先預約。</p></button><button type="button" class="idea" data-idea="i-kibiji" aria-pressed="false"><span class="it"><span>吉備路（桃太郎傳說之路）</span><span class="want">想去？</span></span><p>JR 吉備線到吉備津，看吉備津神社的長迴廊與備中國分寺五重塔，可以租單車慢慢晃。</p></button><button type="button" class="idea" data-idea="i-rest" aria-pressed="false"><span class="it"><span>休息日・洗衣日</span><span class="want">想去？</span></span><p>住處有洗衣機。睡晚一點、洗衣服、逛奉還町商店街，替後半段行程充電。</p></button></div><div class="day-nav"><button class="btn paper" type="button" data-go="1">← 4/7</button><button class="btn" type="button" data-go="3">4/9 →</button></div></article></div><div class="static-day"><article class="card day" style="--c:var(--green);--c-l:var(--green-l)"><div class="day-head"><div class="day-art" style="background:var(--green-l)"><svg viewBox="0 0 160 120" role="img" aria-label="北野異人館的洋館與風見雞"><rect x="100" y="36" width="12" height="22" class="fcl o"></rect><rect x="34" y="60" width="92" height="46" class="fyl o"></rect><path d="M26 62 L80 28 L134 62 Z" class="fc o"></path><path d="M80 28 V12" class="o nf"></path><ellipse cx="80" cy="9" rx="9" ry="5" class="fy o"></ellipse><circle cx="88" cy="5" r="3.5" class="fy o"></circle><path d="M72 9 L67 2 L74 5" class="t nf"></path><path d="M92 5 L97 6" class="t nf"></path><path d="M46 92 V76 Q53 68 60 76 V92 Z M100 92 V76 Q107 68 114 76 V92 Z" class="fs o"></path><path d="M72 106 V86 Q80 78 88 86 V106 Z" class="fg o"></path><circle cx="84" cy="96" r="1.8" class="fi"></circle><path d="M0 106 H160 V120 H0 Z" class="fg"></path><path d="M0 106 H160" class="o nf"></path><use href="#sakura" transform="translate(16 112) scale(.3)"></use><ellipse cx="146" cy="22" rx="5" ry="3" class="fcl t"></ellipse><ellipse cx="136" cy="40" rx="5" ry="3" class="fcl t"></ellipse></svg></div><div class="day-title"><p class="eyebrow">DAY 4 ・ 4/9 (五)</p><h3>搬到神戶・逛異人館</h3><div class="route-line"><span class="nb"><span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">岡山</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">新神戶</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">北野異人館</span></span></div></div></div><div class="stay"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 L16 5 L28 15 V27 H4 Z" class="fp t"></path><rect x="13" y="17" width="7" height="10" rx="2" class="fc t"></rect></svg><span>ホテル モンテ エルマーナ神戸 アマリー・第 1 晚</span></div><ol class="timeline"><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">10:00</span></div><h4>退房，前往岡山站</h4><div class="tags"><span class="tag walk">步行</span></div><p>岡山飯店退房時間是 10:00。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">10:30</span></div><h4>岡山 → 新神戶</h4><div class="tags"><span class="tag shin">新幹線</span></div><p>約 31–58 分，依車種而定（Nozomi／Sakura 較快、Kodama 較慢）。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">11:30</span></div><h4>新神戶 → 三宮</h4><div class="tags"><span class="tag rail">地鐵</span></div><p>搭地鐵到三宮，約 2 分鐘。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">12:00</span></div><h4>寄放行李</h4><div class="tags"><span class="tag walk">步行</span></div><p>地鐵三宮站西口 3 號出口走約 2 分到飯店。入住 15:00 起，可以先問能不能寄放行李。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9B%E3%83%86%E3%83%AB%E3%83%A2%E3%83%B3%E3%83%86%E3%82%A8%E3%83%AB%E3%83%9E%E3%83%BC%E3%83%8A%E7%A5%9E%E6%88%B8%E3%82%A2%E3%83%9E%E3%83%AA%E3%83%BC">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">12:30</span></div><h4>午餐</h4><p>三宮或元町一帶，神戶牛午間套餐是常見選擇。</p></div></li><li class="tl must"><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg></span><div class="tl-card"><div class="tl-row"><span class="time">14:00</span><span class="must-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg>必去</span></div><h4>北野異人館</h4><div class="tags"><span class="tag walk">步行</span></div><p>從飯店步行約 15 分（上坡）。多間洋館各自收費，挑 2–3 間重點參觀、剩下沿北野坂慢慢逛就好。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E9%87%8E%E7%95%B0%E4%BA%BA%E9%A4%A8%E8%A1%97">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">16:30</span></div><h4>回飯店辦理入住</h4><div class="tags"><span class="tag walk">步行</span></div><p>入住 15:00 起，櫃檯 24 小時。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">晚上</span></div><h4>生田神社、元町、南京町</h4><p>生田神社就在飯店隔壁，晚餐可以去元町或南京町（中華街）。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%94%9F%E7%94%B0%E7%A5%9E%E7%A4%BE">開啟地圖</a></div></li></ol><div class="day-nav"><button class="btn paper" type="button" data-go="2">← 4/8</button><button class="btn" type="button" data-go="4">4/10 →</button></div></article></div><div class="static-day"><article class="card day" style="--c:var(--coral);--c-l:var(--coral-l)"><div class="day-head"><div class="day-art" style="background:var(--coral-l)"><svg viewBox="0 0 160 120" role="img" aria-label="明石海峽大橋與小汽車"><circle cx="81" cy="20" r="9" class="fy o"></circle><path d="M-2 60 Q20 56 46 18 M46 18 Q81 64 116 18 M116 18 Q142 56 162 60" class="o nf"></path><path d="M56 30 V76 M64 35 V76 M72 39 V76 M90 39 V76 M98 35 V76 M106 30 V76 M30 40 V76 M18 52 V76 M132 40 V76 M144 52 V76" class="t nf" style="stroke-width:1.5px"></path><path d="M40 88 L42 16 H50 L52 88 Z" class="fp o"></path><path d="M110 88 L112 16 H120 L122 88 Z" class="fp o"></path><path d="M41 36 H51 M41 56 H51 M111 36 H121 M111 56 H121" class="t nf"></path><rect x="-4" y="76" width="168" height="8" class="fy o"></rect><path d="M0 84 H160 V120 H0 Z" class="fs o"></path><path d="M8 98 q6 -4 12 0 t12 0 M100 104 q6 -4 12 0 t12 0 M60 112 q6 -4 12 0 t12 0" class="t nf"></path><path d="M60 76 V68 Q60 64 64 64 H70 L74 58 H84 L88 64 H92 Q96 64 96 68 V76 Z" class="fc o"></path><path d="M72 64 L75 60 H80 V64 Z M83 64 V60 H85 L88 64 Z" class="fs t"></path><circle cx="68" cy="77" r="4.5" class="fi"></circle><circle cx="88" cy="77" r="4.5" class="fi"></circle></svg></div><div class="day-title"><p class="eyebrow">DAY 5 ・ 4/10 (六)</p><h3>自駕賞櫻・看大橋</h3><div class="route-line"><span class="nb"><span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">須磨海岸</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">須磨浦公園</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">山上公園</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">明石海峽大橋</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">美利堅公園</span></span></div></div></div><div class="stay"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 L16 5 L28 15 V27 H4 Z" class="fp t"></path><rect x="13" y="17" width="7" height="10" rx="2" class="fc t"></rect></svg><span>ホテル モンテ エルマーナ神戸 アマリー・第 2 晚</span></div><div class="stay" style="background:var(--yellow-l)"><span>週六路上可能較多車。日本靠左行駛；駕照正本、日文譯本、護照三件要一起帶。</span></div><ol class="timeline"><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">09:00</span></div><h4>取車</h4><div class="tags"><span class="tag car">自駕</span></div><p>取車地點待確認。出發前先設好導航，並確認還車時間與加油規定。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">09:45</span></div><h4>須磨海岸</h4><div class="tags"><span class="tag car">自駕</span></div><p>沿海岸散步，天氣好時可以遠眺淡路島。</p></div></li><li class="tl must"><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg></span><div class="tl-card"><div class="tl-row"><span class="time">10:45</span><span class="must-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg>必去</span></div><h4>須磨浦公園賞櫻</h4><div class="tags"><span class="tag car">自駕</span></div><p>園內櫻花很多，4/10 可能已過盛開期，可以留意比較晚開的八重櫻。導航輸入「須磨浦公園駅（山陽電車）」，附近有市營停車場。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%A0%88%E7%A3%A8%E6%B5%A6%E5%85%AC%E5%9C%92">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">11:30</span></div><h4>須磨浦山上公園</h4><div class="tags"><span class="tag rail">纜車</span></div><p>搭須磨浦纜車上山（約 3 分鐘、往返約 ¥920），營運約 10:00–17:00，季節會調整。山上的回転展望閣可眺望瀨戶內海、淡路島與明石海峽大橋。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%A0%88%E7%A3%A8%E6%B5%A6%E5%B1%B1%E4%B8%8A%E9%81%8A%E5%9C%92">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">13:00</span></div><h4>午餐</h4><p>須磨或舞子一帶，自由安排。</p></div></li><li class="tl must"><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg></span><div class="tl-card"><div class="tl-row"><span class="time">14:00</span><span class="must-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"></path></svg>必去</span></div><h4>明石海峽大橋</h4><div class="tags"><span class="tag car">自駕</span></div><p>到舞子公園近看大橋。可進「舞子海上プロムナード」（9:00–18:00、最後入館 17:30），走在海上約 47 公尺的空中步道。日落後大橋會點燈。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%88%9E%E5%AD%90%E5%85%AC%E5%9C%92">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">16:30</span></div><h4>美利堅公園（Meriken Park）</h4><div class="tags"><span class="tag car">自駕</span></div><p>神戶港灣塔與海邊散步，傍晚看港口夜景很舒服。</p><a class="btn paper sm maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A1%E3%83%AA%E3%82%B1%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF">開啟地圖</a></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">18:00</span></div><h4>還車、晚餐</h4><div class="tags"><span class="tag car">自駕</span></div><p>多數租車公司要求加滿油還車，以合約為準。飯店停車一晚約 ¥2,500 且無法預約，當天還車最單純。</p></div></li></ol><div class="day-nav"><button class="btn paper" type="button" data-go="3">← 4/9</button><button class="btn" type="button" data-go="5">4/11 →</button></div></article></div><div class="static-day"><article class="card day" style="--c:var(--sky);--c-l:var(--sky-l)"><div class="day-head"><div class="day-art" style="background:var(--sky-l)"><svg viewBox="0 0 160 120" role="img" aria-label="飛機與港灣人工島線電車"><g transform="translate(96 32) scale(.42) rotate(-6)"><path d="M-190 30 C-160 10 -140 46 -108 22" class="t nf" style="stroke-dasharray:2 10"></path><g class="plane-anim"><use href="#plane"></use></g></g><g class="cloud"><use href="#cloud" transform="translate(6 12) scale(.45)" class="fsl o"></use></g><rect x="26" y="86" width="12" height="26" class="fp o"></rect><rect x="82" y="86" width="12" height="26" class="fp o"></rect><rect x="136" y="86" width="12" height="26" class="fp o"></rect><rect x="-4" y="82" width="168" height="8" class="fp o"></rect><rect x="14" y="58" width="60" height="24" rx="8" class="fp o"></rect><rect x="80" y="58" width="60" height="24" rx="8" class="fp o"></rect><rect x="14" y="74" width="60" height="5" class="fg"></rect><rect x="80" y="74" width="60" height="5" class="fg"></rect><g class="fs t"><rect x="22" y="64" width="12" height="8" rx="2"></rect><rect x="40" y="64" width="12" height="8" rx="2"></rect><rect x="58" y="64" width="10" height="8" rx="2"></rect><rect x="88" y="64" width="12" height="8" rx="2"></rect><rect x="106" y="64" width="12" height="8" rx="2"></rect><rect x="124" y="64" width="10" height="8" rx="2"></rect></g><path d="M0 108 H160 V120 H0 Z" class="fs o"></path><path d="M8 114 q6 -4 12 0 t12 0 M100 114 q6 -4 12 0 t12 0" class="t nf"></path></svg></div><div class="day-title"><p class="eyebrow">DAY 6 ・ 4/11 (日)</p><h3>回家囉</h3><div class="route-line"><span class="nb"><span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">三宮</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">神戶機場</span></span> <span class="nb"><i>→</i> <span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">高雄</span></span></div></div></div><div class="stay"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 L16 5 L28 15 V27 H4 Z" class="fp t"></path><rect x="13" y="17" width="7" height="10" rx="2" class="fc t"></rect></svg><span>返程日，平安回家</span></div><ol class="timeline"><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">10:00</span></div><h4>退房，走到三宮站</h4><div class="tags"><span class="tag walk">步行</span></div><p>飯店退房時間是 11:00，但早點出發比較從容。步行約 7 分到 JR 三ノ宮站。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">10:20</span></div><h4>三宮 → 神戶機場</h4><div class="tags"><span class="tag rail">Port Liner</span></div><p>約 18 分鐘、¥340。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time">11:00</span></div><h4>報到、退稅、買伴手禮</h4><p>國際線建議起飛前 2 小時到。退稅方式 2026 年起有調整，購物前先確認最新規定，收據與護照留好。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time fixed">13:15</span></div><h4>神戶機場起飛</h4><div class="tags"><span class="tag air">飛機</span></div><p>飛往高雄小港機場，飛行約 3 小時 15 分。</p></div></li><li class="tl"><span class="node"></span><div class="tl-card"><div class="tl-row"><span class="time fixed">15:30</span></div><h4>抵達高雄小港機場</h4><div class="tags"><span class="tag air">飛機</span></div><p>旅程平安結束。</p></div></li></ol><div class="day-nav"><button class="btn paper" type="button" data-go="4">← 4/10</button><span></span></div></article></div></div>
+  <noscript><p>需要開啟 JavaScript 才能顯示每日行程。</p></noscript>
+</section>
+
+<!-- ================= STAY ================= -->
+<section id="stay" aria-labelledby="h-stay">
+  <div class="sec-head">
+    <span class="sec-ico" style="--c:var(--yellow)">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 L16 5 L28 15 V27 H4 Z" class="fp t"/><rect x="13" y="17" width="7" height="10" rx="2" class="fc t"/></svg>
+    </span>
+    <h2 id="h-stay">住宿<span class="kana">おやど</span></h2>
+  </div>
+
+  <div class="hotels">
+    <article class="card hotel" style="--c:var(--coral);--c-l:var(--coral-l)">
+      <div class="hotel-top">
+        <div class="hotel-ico">
+          <svg viewBox="0 0 64 64" role="img" aria-label="桃子插圖">
+            <path d="M32 18 C18 14 8 26 12 40 C16 54 28 58 32 58 C36 58 48 54 52 40 C56 26 46 14 32 18 Z" class="fc o"/>
+            <path d="M32 20 C27 29 29 42 36 52" class="t nf"/>
+            <path d="M32 18 C33 9 43 6 51 10 C47 18 39 21 32 18 Z" class="fg o"/>
+            <ellipse cx="22" cy="32" rx="3" ry="5" transform="rotate(20 22 32)" class="fcl"/>
+          </svg>
+        </div>
+        <div>
+          <h3>ラディアントイン岡山駅西口</h3>
+          <p class="en">Radiant Inn 岡山站西口</p>
+          <span class="stay-badge">岡山 ・ 3 晚</span>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="cell"><small>入住 4/6 (二)</small><b>15:00 起</b></div>
+        <div class="cell"><small>退房 4/9 (五)</small><b>10:00 前</b></div>
+      </div>
+      <div class="addr"><small>地址</small><span id="addr1">〒700-0026 岡山県岡山市北区奉還町1-10-34</span></div>
+      <div class="actions">
+        <a class="btn sky sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3%E3%83%88%E3%82%A4%E3%83%B3%E5%B2%A1%E5%B1%B1%E9%A7%85%E8%A5%BF%E5%8F%A3">開啟地圖</a>
+        <button class="btn paper sm" type="button" data-copy="#addr1">複製地址</button>
+        <a class="btn paper sm" href="tel:+818073562900">電話 080-7356-2900</a>
+      </div>
+      <ul class="notes">
+        <li>岡山站步行約 6 分，奉還町商店街就在附近</li>
+        <li><b>無櫃檯、自助入住</b>（15:00–24:00）：請在入住前約 3 天（4/3 前）主動聯絡飯店確認方式</li>
+        <li>公寓式客房，有洗衣機和簡易廚房，4/8 可以安排洗衣</li>
+        <li>可事先寄放行李（簡易衣帽間）；沒有停車場</li>
+      </ul>
+    </article>
+
+    <article class="card hotel" style="--c:var(--sky);--c-l:var(--sky-l)">
+      <div class="hotel-top">
+        <div class="hotel-ico">
+          <svg viewBox="0 0 64 64" role="img" aria-label="神戶港灣塔插圖">
+            <path d="M0 52 H64" class="o nf"/>
+            <path d="M22 14 Q31 32 18 52 H46 Q33 32 42 14 Z" class="fc o"/>
+            <path d="M24 22 H40 M27 32 H37 M24 42 H40 M25 22 L38 32 L25 42 M39 22 L26 32 L39 42" class="t nf"/>
+            <ellipse cx="32" cy="12" rx="13" ry="5" class="fy o"/>
+            <path d="M32 7 V2" class="o nf"/>
+            <path d="M6 58 q4 -4 8 0 t8 0 t8 0 t8 0 t8 0 t8 0" class="t nf"/>
+          </svg>
+        </div>
+        <div>
+          <h3><span class="nb">ホテル モンテ</span> <span class="nb">エルマーナ神戸</span> <span class="nb">アマリー</span></h3>
+          <p class="en">Hotel Monte Hermana Kobe Amalie</p>
+          <span class="stay-badge">神戶三宮 ・ 2 晚</span>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="cell"><small>入住 4/9 (五)</small><b>15:00 起</b></div>
+        <div class="cell"><small>退房 4/11 (日)</small><b>11:00 前</b></div>
+      </div>
+      <div class="addr"><small>地址</small><span id="addr2">〒650-0004 兵庫県神戸市中央区中山手通2-2-28</span></div>
+      <div class="actions">
+        <a class="btn sky sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E3%83%A2%E3%83%B3%E3%83%86%E3%82%A8%E3%83%AB%E3%83%9E%E3%83%BC%E3%83%8A%E7%A5%9E%E6%88%B8%E3%82%A2%E3%83%9E%E3%83%AA%E3%83%BC">開啟地圖</a>
+        <button class="btn paper sm" type="button" data-copy="#addr2">複製地址</button>
+      </div>
+      <ul class="notes">
+        <li>JR 三ノ宮站西口步行約 7 分，地鐵三宮站西口 3 號出口約 2 分，緊鄰生田神社</li>
+        <li>24 小時櫃檯；入住前可先詢問能否寄放行李</li>
+        <li><b>停車場</b>一晚約 ¥2,500，戶外、無法預約。4/10 自駕要不要過夜，先決定</li>
+        <li>神戶機場約 7 公里，Port Liner 約 18 分</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ================= TODO ================= -->
+<section id="todo" aria-labelledby="h-todo">
+  <div class="sec-head">
+    <span class="sec-ico" style="--c:var(--coral)">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="24" rx="6" class="fp t"/><path d="M10 16 L14.5 20.5 L22 11" class="t nf" style="stroke-width:3px"/></svg>
+    </span>
+    <h2 id="h-todo">待辦清單<span class="kana">やることリスト</span></h2>
+  </div>
+  <div class="card list-card" style="--c:var(--coral)">
+    <div class="prog"><div class="bar"><i id="todo-bar"></i></div><span class="count" id="todo-count">0/0</span></div>
+    <div id="todo-list"><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-pick"><span class="box"></span><span class="txt">決定 4/8 要去哪裡（直島／吉備路／休息日）<span class="hint">4/8</span></span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-hotel"><span class="box"></span><span class="txt">聯絡岡山飯店，確認自助入住方式<span class="hint">4/3 前</span></span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-car"><span class="box"></span><span class="txt">預約 4/10 租車，確認取車與還車地點、時間<span class="hint">越早越好</span></span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-lic"><span class="box"></span><span class="txt">辦理台灣駕照日文譯本（自駕必備）<span class="hint">出發前</span></span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-vjw"><span class="box"></span><span class="txt">完成 Visit Japan Web 填寫（入境審查與海關 QR Code）<span class="hint">出發前</span></span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-sakura"><span class="box"></span><span class="txt">查姬路城、後樂園、須磨浦公園的櫻花開花狀況<span class="hint">出發前一週</span></span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-shin"><span class="box"></span><span class="txt">決定 4/9 岡山 → 新神戶的新幹線班次<span class="hint">4/9</span></span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-park"><span class="box"></span><span class="txt">決定車子 4/10 要不要停飯店過夜（一晚約 ¥2,500，無法預約）<span class="hint">4/10</span></span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-sim"><span class="box"></span><span class="txt">訂 eSIM 或確認電信漫遊方案</span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="t-ic"><span class="box"></span><span class="txt">準備 IC 卡（ICOCA 或 Suica，手機或實體皆可）</span></label></div>
+    <form class="add" id="todo-add" autocomplete="off">
+      <input id="todo-input" type="text" placeholder="再加一件事…" maxlength="60" aria-label="新增待辦">
+      <button class="btn coral" type="submit">加入</button>
+    </form>
+    <div class="tools"><button class="btn paper sm" type="button" id="todo-reset">清除打勾</button></div>
+  </div>
+</section>
+
+<!-- ================= PREP ================= -->
+<section id="prep" aria-labelledby="h-prep">
+  <div class="sec-head">
+    <span class="sec-ico" style="--c:var(--green)">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 9 V6 H20 V9" class="t nf"/><rect x="4" y="9" width="24" height="18" rx="5" class="fp t"/><path d="M4 17 H28" class="t nf"/><rect x="14" y="15" width="4" height="4" rx="1" class="fy t"/></svg>
+    </span>
+    <h2 id="h-prep">出發前清單<span class="kana">もちものチェック</span></h2>
+  </div>
+  <div class="card list-card" style="--c:var(--green)">
+    <div class="prog"><div class="bar"><i id="prep-bar"></i></div><span class="count" id="prep-count">0/0</span></div>
+    <div id="prep-list"><div class="grp"><span class="grp-title" style="--c:var(--coral)">證件與錢</span><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-pass"><span class="box"></span><span class="txt">護照（確認效期，影本另放一份）</span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-tix"><span class="box"></span><span class="txt">電子機票與登機資訊（截圖存手機）</span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-lic"><span class="box"></span><span class="txt">駕照正本＋日文譯本（自駕必帶，三件配套）</span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-yen"><span class="box"></span><span class="txt">日幣現金</span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-card"><span class="box"></span><span class="txt">信用卡／金融卡（確認海外刷卡與提款已開通）</span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-ins"><span class="box"></span><span class="txt">旅平險或旅遊不便險保單</span></label></div><div class="grp"><span class="grp-title" style="--c:var(--sky)">手機與電子</span><label class="chk" style="--c:var(--sky)"><input type="checkbox" data-id="p-phone"><span class="box"></span><span class="txt">手機、充電線、充電器</span></label><label class="chk" style="--c:var(--sky)"><input type="checkbox" data-id="p-bank"><span class="box"></span><span class="txt">行動電源（隨身帶，不可託運）</span></label><label class="chk" style="--c:var(--sky)"><input type="checkbox" data-id="p-sim"><span class="box"></span><span class="txt">eSIM／SIM 卡已設定好</span></label><label class="chk" style="--c:var(--sky)"><input type="checkbox" data-id="p-map"><span class="box"></span><span class="txt">Google 地圖離線下載（姬路、岡山、神戶）</span></label><label class="chk" style="--c:var(--sky)"><input type="checkbox" data-id="p-plug"><span class="box"></span><span class="txt">日本插座與台灣相同，通常不需轉接頭</span></label></div><div class="grp"><span class="grp-title" style="--c:var(--green)">衣物與日用</span><label class="chk" style="--c:var(--green)"><input type="checkbox" data-id="p-coat"><span class="box"></span><span class="txt">薄外套，4 月早晚偏涼，用洋蔥式穿法</span></label><label class="chk" style="--c:var(--green)"><input type="checkbox" data-id="p-shoe"><span class="box"></span><span class="txt">好走的鞋（每天走很多路）</span></label><label class="chk" style="--c:var(--green)"><input type="checkbox" data-id="p-rain"><span class="box"></span><span class="txt">折疊傘或輕便雨衣</span></label><label class="chk" style="--c:var(--green)"><input type="checkbox" data-id="p-med"><span class="box"></span><span class="txt">常備藥、OK 繃、腸胃藥</span></label><label class="chk" style="--c:var(--green)"><input type="checkbox" data-id="p-bag"><span class="box"></span><span class="txt">折疊購物袋、小洗衣袋（岡山住處有洗衣機，衣服可少帶）</span></label></div><div class="grp"><span class="grp-title" style="--c:var(--yellow)">自駕專用（4/10）</span><label class="chk" style="--c:var(--yellow)"><input type="checkbox" data-id="p-rent"><span class="box"></span><span class="txt">租車確認信或預約編號</span></label><label class="chk" style="--c:var(--yellow)"><input type="checkbox" data-id="p-navi"><span class="box"></span><span class="txt">手機架、導航已設好目的地</span></label><label class="chk" style="--c:var(--yellow)"><input type="checkbox" data-id="p-etc"><span class="box"></span><span class="txt">確認租車是否含 ETC 卡與停車費說明</span></label></div><div class="grp"><span class="grp-title" style="--c:var(--coral)">出發當天</span><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-web"><span class="box"></span><span class="txt">線上報到、選好座位</span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-bag2"><span class="box"></span><span class="txt">行李重量確認（含回程要放伴手禮）</span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-last"><span class="box"></span><span class="txt">出門前檢查：護照、手機、錢包、鑰匙</span></label><label class="chk" style="--c:var(--coral)"><input type="checkbox" data-id="p-home"><span class="box"></span><span class="txt">關瓦斯、關電器、倒垃圾</span></label></div></div>
+    <div class="tools"><button class="btn paper sm" type="button" id="prep-reset">清除打勾</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <svg viewBox="0 0 220 70" role="img" aria-label="櫻花枝與手寫字">
+    <path d="M6 58 C50 46 80 56 120 38 S190 18 214 24" class="o nf"/>
+    <g class="fc t"><circle cx="40" cy="48" r="9"/><circle cx="88" cy="50" r="9"/><circle cx="140" cy="32" r="9"/><circle cx="188" cy="22" r="9"/></g>
+    <g class="fy t"><circle cx="40" cy="48" r="3"/><circle cx="88" cy="50" r="3"/><circle cx="140" cy="32" r="3"/><circle cx="188" cy="22" r="3"/></g>
+    <g class="fcl t"><ellipse cx="64" cy="30" rx="6" ry="3.5" transform="rotate(-30 64 30)"/><ellipse cx="116" cy="16" rx="6" ry="3.5" transform="rotate(20 116 16)"/><ellipse cx="164" cy="56" rx="6" ry="3.5" transform="rotate(40 164 56)"/></g>
+  </svg>
+  <p style="color:var(--ink);font-size:16px">いってきます！</p>
+  <p>營業時間、票價與班次可能變動，出發前請再確認官方資訊。</p>
+</footer>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+/* ---------- persistence ---------- */
+var KEY='kansai-sakura-trip-2027';
+var state={checks:{},custom:[],ideas:{}};
+try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);state.checks=p.checks||{};state.custom=p.custom||[];state.ideas=p.ideas||{};}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+
+/* ---------- helpers ---------- */
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function mapUrl(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)}
+function tag(k,t){return '<span class="tag '+k+'">'+t+'</span>'}
+var STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.9 8.8 L21.7 9.5 L16.6 14.1 L18.1 20.9 L12 17.4 L5.9 20.9 L7.4 14.1 L2.3 9.5 L9.1 8.8 Z" class="fy t"/></svg>';
+var DOT='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" class="fi"/></svg>';
+
+/* ---------- day illustrations ---------- */
+var ART={
+d1:'<svg viewBox="0 0 160 120" role="img" aria-label="姬路城與櫻花">'
+ +'<g class="cloud"><use href="#cloud" transform="translate(6 8) scale(.5)" class="fp o"/></g>'
+ +'<use href="#castle" transform="translate(80 108) scale(.36)"/>'
+ +'<use href="#sakura" transform="translate(22 112) scale(.34)"/><use href="#sakura" transform="translate(140 112) scale(.3)"/>'
+ +'<path d="M0 108 H160 V120 H0 Z" class="fg"/><path d="M0 108 H160" class="o nf"/></svg>',
+d2:'<svg viewBox="0 0 160 120" role="img" aria-label="倉敷川畔的白壁倉屋與小船">'
+ +'<rect x="8" y="46" width="72" height="46" class="fp o"/>'
+ +'<rect x="8" y="68" width="72" height="24" class="fsl"/>'
+ +'<path d="M8 68 H80 M8 76 H80 M8 84 H80 M20 68 V92 M32 68 V92 M44 68 V92 M56 68 V92 M68 68 V92" class="t nf" style="stroke-width:1.5px"/>'
+ +'<rect x="20" y="52" width="14" height="12" rx="2" class="fy t"/><rect x="50" y="52" width="14" height="12" rx="2" class="fy t"/>'
+ +'<path d="M2 48 H86 L72 28 H16 Z" class="fc o"/>'
+ +'<path d="M128 90 C130 70 128 56 124 44" class="o nf"/>'
+ +'<use href="#blob" transform="translate(126 40) scale(.5)" class="fg o"/>'
+ +'<path d="M106 44 C102 60 104 74 108 84 M114 52 C111 66 113 78 116 88 M138 52 C142 66 140 78 137 88 M146 44 C151 60 148 74 146 84" class="t nf"/>'
+ +'<path d="M0 94 H160 V120 H0 Z" class="fs o"/>'
+ +'<path d="M10 104 q6 -4 12 0 t12 0 M118 108 q6 -4 12 0 t12 0" class="t nf"/>'
+ +'<path d="M46 100 H112 L104 110 Q80 114 56 110 Z" class="fy o"/>'
+ +'<rect x="76" y="88" width="10" height="12" rx="3" class="fc t"/><circle cx="81" cy="82" r="6" class="fp o"/><path d="M75 79 H87 L81 74 Z" class="fy t"/>'
+ +'<ellipse cx="100" cy="20" rx="5" ry="3" class="fcl t"/><ellipse cx="58" cy="14" rx="5" ry="3" class="fcl t"/></svg>',
+d3:'<svg viewBox="0 0 160 120" role="img" aria-label="路標：還沒決定去哪裡">'
+ +'<g class="cloud"><use href="#cloud" transform="translate(98 8) scale(.5)" class="fsl o"/></g>'
+ +'<rect x="75" y="26" width="10" height="82" class="fy o"/>'
+ +'<path d="M85 34 H122 L134 42 L122 50 H85 Z" class="fc o"/>'
+ +'<path d="M75 56 H40 L28 64 L40 72 H75 Z" class="fg o"/>'
+ +'<path d="M85 78 H116 L126 85 L116 92 H85 Z" class="fs o"/>'
+ +'<circle cx="38" cy="26" r="15" class="fp o"/><path d="M44 38 L52 46 L50 32" class="fp o"/>'
+ +'<text x="38" y="34" text-anchor="middle" font-size="22" fill="#3E3A39">?</text>'
+ +'<path d="M0 108 H160 V120 H0 Z" class="fg"/><path d="M0 108 H160" class="o nf"/></svg>',
+d4:'<svg viewBox="0 0 160 120" role="img" aria-label="北野異人館的洋館與風見雞">'
+ +'<rect x="100" y="36" width="12" height="22" class="fcl o"/>'
+ +'<rect x="34" y="60" width="92" height="46" class="fyl o"/>'
+ +'<path d="M26 62 L80 28 L134 62 Z" class="fc o"/>'
+ +'<path d="M80 28 V12" class="o nf"/>'
+ +'<ellipse cx="80" cy="9" rx="9" ry="5" class="fy o"/><circle cx="88" cy="5" r="3.5" class="fy o"/><path d="M72 9 L67 2 L74 5" class="t nf"/><path d="M92 5 L97 6" class="t nf"/>'
+ +'<path d="M46 92 V76 Q53 68 60 76 V92 Z M100 92 V76 Q107 68 114 76 V92 Z" class="fs o"/>'
+ +'<path d="M72 106 V86 Q80 78 88 86 V106 Z" class="fg o"/><circle cx="84" cy="96" r="1.8" class="fi"/>'
+ +'<path d="M0 106 H160 V120 H0 Z" class="fg"/><path d="M0 106 H160" class="o nf"/>'
+ +'<use href="#sakura" transform="translate(16 112) scale(.3)"/>'
+ +'<ellipse cx="146" cy="22" rx="5" ry="3" class="fcl t"/><ellipse cx="136" cy="40" rx="5" ry="3" class="fcl t"/></svg>',
+d5:'<svg viewBox="0 0 160 120" role="img" aria-label="明石海峽大橋與小汽車">'
+ +'<circle cx="81" cy="20" r="9" class="fy o"/>'
+ +'<path d="M-2 60 Q20 56 46 18 M46 18 Q81 64 116 18 M116 18 Q142 56 162 60" class="o nf"/>'
+ +'<path d="M56 30 V76 M64 35 V76 M72 39 V76 M90 39 V76 M98 35 V76 M106 30 V76 M30 40 V76 M18 52 V76 M132 40 V76 M144 52 V76" class="t nf" style="stroke-width:1.5px"/>'
+ +'<path d="M40 88 L42 16 H50 L52 88 Z" class="fp o"/><path d="M110 88 L112 16 H120 L122 88 Z" class="fp o"/>'
+ +'<path d="M41 36 H51 M41 56 H51 M111 36 H121 M111 56 H121" class="t nf"/>'
+ +'<rect x="-4" y="76" width="168" height="8" class="fy o"/>'
+ +'<path d="M0 84 H160 V120 H0 Z" class="fs o"/>'
+ +'<path d="M8 98 q6 -4 12 0 t12 0 M100 104 q6 -4 12 0 t12 0 M60 112 q6 -4 12 0 t12 0" class="t nf"/>'
+ +'<path d="M60 76 V68 Q60 64 64 64 H70 L74 58 H84 L88 64 H92 Q96 64 96 68 V76 Z" class="fc o"/>'
+ +'<path d="M72 64 L75 60 H80 V64 Z M83 64 V60 H85 L88 64 Z" class="fs t"/>'
+ +'<circle cx="68" cy="77" r="4.5" class="fi"/><circle cx="88" cy="77" r="4.5" class="fi"/></svg>',
+d6:'<svg viewBox="0 0 160 120" role="img" aria-label="飛機與港灣人工島線電車">'
+ +'<g transform="translate(96 32) scale(.42) rotate(-6)"><path d="M-190 30 C-160 10 -140 46 -108 22" class="t nf" style="stroke-dasharray:2 10"/><g class="plane-anim"><use href="#plane"/></g></g>'
+ +'<g class="cloud"><use href="#cloud" transform="translate(6 12) scale(.45)" class="fsl o"/></g>'
+ +'<rect x="26" y="86" width="12" height="26" class="fp o"/><rect x="82" y="86" width="12" height="26" class="fp o"/><rect x="136" y="86" width="12" height="26" class="fp o"/>'
+ +'<rect x="-4" y="82" width="168" height="8" class="fp o"/>'
+ +'<rect x="14" y="58" width="60" height="24" rx="8" class="fp o"/><rect x="80" y="58" width="60" height="24" rx="8" class="fp o"/>'
+ +'<rect x="14" y="74" width="60" height="5" class="fg"/><rect x="80" y="74" width="60" height="5" class="fg"/>'
+ +'<g class="fs t"><rect x="22" y="64" width="12" height="8" rx="2"/><rect x="40" y="64" width="12" height="8" rx="2"/><rect x="58" y="64" width="10" height="8" rx="2"/><rect x="88" y="64" width="12" height="8" rx="2"/><rect x="106" y="64" width="12" height="8" rx="2"/><rect x="124" y="64" width="10" height="8" rx="2"/></g>'
+ +'<path d="M0 108 H160 V120 H0 Z" class="fs o"/><path d="M8 114 q6 -4 12 0 t12 0 M100 114 q6 -4 12 0 t12 0" class="t nf"/></svg>'
+};
+
+/* ---------- itinerary data ---------- */
+var DAYS=[
+{id:'d1',date:'2027-04-06',md:'4/6',wd:'二',color:'coral',title:'白鷺城初見面',route:['神戶機場','姬路車站','姬路城','岡山'],
+ stay:'ラディアントイン岡山駅西口・第 1 晚',
+ items:[
+ {t:'08:15',fixed:1,title:'高雄小港機場起飛',tags:[['air','飛機']],desc:'飛往神戶機場（UKB），飛行約 3 小時。'},
+ {t:'12:15',fixed:1,title:'抵達神戶機場',tags:[['air','飛機']],desc:'入境審查、領行李。出發前先填好 Visit Japan Web 會快很多。'},
+ {t:'13:30',title:'神戶機場 → 三宮',tags:[['rail','Port Liner']],desc:'無人駕駛電車，約 18 分鐘、¥340。順便處理 IC 卡。'},
+ {t:'14:00',title:'三宮 → 姬路車站',tags:[['rail','JR 新快速']],desc:'約 40 分鐘。'},
+ {t:'15:00',title:'姬路車站 → 姬路城',tags:[['walk','步行'],['bus','巴士']],desc:'沿大手前通直走約 20 分鐘；累了可搭巴士到「大手門前」再走約 5 分。'},
+ {t:'15:30',must:1,title:'姬路城',tags:[['walk','步行']],desc:'世界遺產「白鷺城」。開放 9:00–17:00、最後入城 16:00，所以先進天守，外觀與西之丸庭園的櫻花留到最後拍。入城費 2026/3 起調整，以官網為準。',map:'姫路城'},
+ {t:'17:30',title:'姬路 → 岡山',tags:[['shin','新幹線'],['rail','JR 在來線']],desc:'新幹線約 30 分，在來線較久但較省，二選一。'},
+ {t:'19:00',title:'入住 ラディアントイン岡山駅西口',tags:[['walk','步行']],desc:'岡山站步行約 6 分。無櫃檯、自助入住，記得事先聯絡飯店。',map:'ラディアントイン岡山駅西口'},
+ {t:'晚上',title:'奉還町商店街吃晚餐',desc:'離飯店步行約 4 分。岡山名物可以試試散壽司（ばらずし）。'}
+ ]},
+{id:'d2',date:'2027-04-07',md:'4/7',wd:'三',color:'yellow',title:'烏城、名園與白壁老街',route:['岡山城','後樂園','倉敷美觀'],
+ stay:'ラディアントイン岡山駅西口・第 2 晚',
+ items:[
+ {t:'09:00',title:'岡山站 → 岡山城',tags:[['bus','路面電車'],['walk','步行']],desc:'搭路面電車到「城下」站，再步行約 10 分。'},
+ {t:'09:30',title:'岡山城（烏城）',desc:'黑色外牆的「烏城」，9:00–17:30（最後入館 17:00）。與後樂園有共通券，約 ¥800。',map:'岡山城'},
+ {t:'11:00',title:'月見橋 → 後樂園',tags:[['walk','步行']],desc:'過月見橋就是後樂園，從岡山城走過去很近。'},
+ {t:'11:15',must:1,title:'岡山後樂園',desc:'日本三名園之一。3/20–9/30 開放 7:30–18:00（最後入園 17:45），櫻花約 3 月下旬到 4 月上旬。',map:'岡山後楽園'},
+ {t:'13:00',title:'回岡山站午餐',tags:[['bus','巴士／路面電車']],desc:'站前吃完再出發去倉敷。'},
+ {t:'14:15',title:'岡山 → 倉敷',tags:[['rail','JR 山陽本線']],desc:'約 17 分鐘、¥320。'},
+ {t:'14:45',title:'倉敷站 → 美觀地區',tags:[['walk','步行']],desc:'步行約 15 分鐘。'},
+ {t:'15:15',must:1,title:'倉敷美觀地區',desc:'白壁倉屋、柳樹和倉敷川，可以坐川舟。大原美術館 9:00–17:00（最後入館 16:30），週一休館，4/7 是週三有開。傍晚店家陸續打烊，想逛的先排前面。',map:'倉敷美観地区'},
+ {t:'17:30',title:'倉敷 → 岡山',tags:[['rail','JR']],desc:'回程一樣約 17 分鐘。'},
+ {t:'晚上',title:'岡山站周邊晚餐',desc:'自由安排。'}
+ ]},
+{id:'d3',date:'2027-04-08',md:'4/8',wd:'四',color:'sky',title:'還沒決定的一天',route:['待定'],
+ stay:'ラディアントイン岡山駅西口・第 3 晚',
+ pending:1,
+ ideas:[
+  {id:'i-naoshima',t:'直島（藝術之島）',d:'JR 到宇野，再搭渡輪過海。建議排整天，地中美術館等熱門館需要事先預約。'},
+  {id:'i-kibiji',t:'吉備路（桃太郎傳說之路）',d:'JR 吉備線到吉備津，看吉備津神社的長迴廊與備中國分寺五重塔，可以租單車慢慢晃。'},
+  {id:'i-rest',t:'休息日・洗衣日',d:'住處有洗衣機。睡晚一點、洗衣服、逛奉還町商店街，替後半段行程充電。'}
+ ],
+ items:[
+ {t:'全天',title:'待定',desc:'連續第 3 晚住岡山，行李不用搬。從下面三個點子選一個，或之後再補上你的安排。'}
+ ]},
+{id:'d4',date:'2027-04-09',md:'4/9',wd:'五',color:'green',title:'搬到神戶・逛異人館',route:['岡山','新神戶','北野異人館'],
+ stay:'ホテル モンテ エルマーナ神戸 アマリー・第 1 晚',
+ items:[
+ {t:'10:00',title:'退房，前往岡山站',tags:[['walk','步行']],desc:'岡山飯店退房時間是 10:00。'},
+ {t:'10:30',title:'岡山 → 新神戶',tags:[['shin','新幹線']],desc:'約 31–58 分，依車種而定（Nozomi／Sakura 較快、Kodama 較慢）。'},
+ {t:'11:30',title:'新神戶 → 三宮',tags:[['rail','地鐵']],desc:'搭地鐵到三宮，約 2 分鐘。'},
+ {t:'12:00',title:'寄放行李',tags:[['walk','步行']],desc:'地鐵三宮站西口 3 號出口走約 2 分到飯店。入住 15:00 起，可以先問能不能寄放行李。',map:'ホテルモンテエルマーナ神戸アマリー'},
+ {t:'12:30',title:'午餐',desc:'三宮或元町一帶，神戶牛午間套餐是常見選擇。'},
+ {t:'14:00',must:1,title:'北野異人館',tags:[['walk','步行']],desc:'從飯店步行約 15 分（上坡）。多間洋館各自收費，挑 2–3 間重點參觀、剩下沿北野坂慢慢逛就好。',map:'北野異人館街'},
+ {t:'16:30',title:'回飯店辦理入住',tags:[['walk','步行']],desc:'入住 15:00 起，櫃檯 24 小時。'},
+ {t:'晚上',title:'生田神社、元町、南京町',desc:'生田神社就在飯店隔壁，晚餐可以去元町或南京町（中華街）。',map:'生田神社'}
+ ]},
+{id:'d5',date:'2027-04-10',md:'4/10',wd:'六',color:'coral',title:'自駕賞櫻・看大橋',route:['須磨海岸','須磨浦公園','山上公園','明石海峽大橋','美利堅公園'],
+ stay:'ホテル モンテ エルマーナ神戸 アマリー・第 2 晚',
+ note:'週六路上可能較多車。日本靠左行駛；駕照正本、日文譯本、護照三件要一起帶。',
+ items:[
+ {t:'09:00',title:'取車',tags:[['car','自駕']],desc:'取車地點待確認。出發前先設好導航，並確認還車時間與加油規定。'},
+ {t:'09:45',title:'須磨海岸',tags:[['car','自駕']],desc:'沿海岸散步，天氣好時可以遠眺淡路島。'},
+ {t:'10:45',must:1,title:'須磨浦公園賞櫻',tags:[['car','自駕']],desc:'園內櫻花很多，4/10 可能已過盛開期，可以留意比較晚開的八重櫻。導航輸入「須磨浦公園駅（山陽電車）」，附近有市營停車場。',map:'須磨浦公園'},
+ {t:'11:30',title:'須磨浦山上公園',tags:[['rail','纜車']],desc:'搭須磨浦纜車上山（約 3 分鐘、往返約 ¥920），營運約 10:00–17:00，季節會調整。山上的回転展望閣可眺望瀨戶內海、淡路島與明石海峽大橋。',map:'須磨浦山上遊園'},
+ {t:'13:00',title:'午餐',desc:'須磨或舞子一帶，自由安排。'},
+ {t:'14:00',must:1,title:'明石海峽大橋',tags:[['car','自駕']],desc:'到舞子公園近看大橋。可進「舞子海上プロムナード」（9:00–18:00、最後入館 17:30），走在海上約 47 公尺的空中步道。日落後大橋會點燈。',map:'舞子公園'},
+ {t:'16:30',title:'美利堅公園（Meriken Park）',tags:[['car','自駕']],desc:'神戶港灣塔與海邊散步，傍晚看港口夜景很舒服。',map:'メリケンパーク'},
+ {t:'18:00',title:'還車、晚餐',tags:[['car','自駕']],desc:'多數租車公司要求加滿油還車，以合約為準。飯店停車一晚約 ¥2,500 且無法預約，當天還車最單純。'}
+ ]},
+{id:'d6',date:'2027-04-11',md:'4/11',wd:'日',color:'sky',title:'回家囉',route:['三宮','神戶機場','高雄'],
+ stay:'返程日，平安回家',
+ items:[
+ {t:'10:00',title:'退房，走到三宮站',tags:[['walk','步行']],desc:'飯店退房時間是 11:00，但早點出發比較從容。步行約 7 分到 JR 三ノ宮站。'},
+ {t:'10:20',title:'三宮 → 神戶機場',tags:[['rail','Port Liner']],desc:'約 18 分鐘、¥340。'},
+ {t:'11:00',title:'報到、退稅、買伴手禮',desc:'國際線建議起飛前 2 小時到。退稅方式 2026 年起有調整，購物前先確認最新規定，收據與護照留好。'},
+ {t:'13:15',fixed:1,title:'神戶機場起飛',tags:[['air','飛機']],desc:'飛往高雄小港機場，飛行約 3 小時 15 分。'},
+ {t:'15:30',fixed:1,title:'抵達高雄小港機場',tags:[['air','飛機']],desc:'旅程平安結束。'}
+ ]}
+];
+
+/* ---------- render day panel ---------- */
+var tabsEl=$('#tabs'),panel=$('#panel'),cur=0;
+function ymd(d){var m=d.getMonth()+1,day=d.getDate();return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(day<10?'0':'')+day}
+var todayStr=ymd(new Date());
+
+function renderTabs(){
+  tabsEl.innerHTML=DAYS.map(function(d,i){
+    return '<button class="tab'+(d.date===todayStr?' today':'')+'" role="tab" id="tab-'+i+'" aria-selected="'+(i===cur)+'" aria-controls="panel" tabindex="'+(i===cur?0:-1)+'" data-i="'+i+'" style="--c:var(--'+d.color+')">'
+      +'<small>DAY '+(i+1)+'</small><span class="d">'+d.md+'</span><span class="w">'+d.wd+'</span></button>';
+  }).join('');
+}
+function itemHTML(it){
+  var tags=(it.tags||[]).map(function(t){return tag(t[0],t[1])}).join('');
+  return '<li class="tl'+(it.must?' must':'')+'"><span class="node">'+(it.must?STAR:'')+'</span><div class="tl-card">'
+   +'<div class="tl-row"><span class="time'+(it.fixed?' fixed':'')+'">'+esc(it.t)+'</span>'+(it.must?'<span class="must-badge">'+STAR+'必去</span>':'')+'</div>'
+   +'<h4>'+esc(it.title)+'</h4>'
+   +(tags?'<div class="tags">'+tags+'</div>':'')
+   +(it.desc?'<p>'+esc(it.desc)+'</p>':'')
+   +(it.map?'<a class="btn paper sm maplink" target="_blank" rel="noopener" href="'+mapUrl(it.map)+'">開啟地圖</a>':'')
+   +'</div></li>';
+}
+function ideasHTML(d){
+  if(!d.ideas)return '';
+  return '<div class="ideas" style="padding:0 16px 16px"><p class="note-line" style="margin:6px 0 0">候補點子，點一下標示「想去」：</p>'+d.ideas.map(function(x){
+    var on=!!state.ideas[x.id];
+    return '<button type="button" class="idea" data-idea="'+x.id+'" aria-pressed="'+on+'"><span class="it"><span>'+esc(x.t)+'</span><span class="want">'+(on?'想去 ♥':'想去？')+'</span></span><p>'+esc(x.d)+'</p></button>';
+  }).join('')+'</div>';
+}
+function renderDay(i,scroll){
+  cur=i;var d=DAYS[i];
+  renderTabs();
+  var prev=i>0?DAYS[i-1]:null,next=i<DAYS.length-1?DAYS[i+1]:null;
+  panel.setAttribute('aria-labelledby','tab-'+i);
+  panel.innerHTML='<article class="card day" style="--c:var(--'+d.color+');--c-l:var(--'+d.color+'-l)">'
+   +'<div class="day-head"><div class="day-art" style="background:var(--'+d.color+'-l)">'+ART[d.id]+'</div>'
+   +'<div class="day-title"><p class="eyebrow">DAY '+(i+1)+' ・ '+d.md+' ('+d.wd+')</p><h3>'+esc(d.title)+'</h3>'
+   +'<div class="route-line">'+d.route.map(function(r,k){return '<span class="nb">'+(k?'<i>→</i> ':'')+'<span class="chip" style="padding:0 8px;font-size:12px;border-width:2px">'+esc(r)+'</span></span>'}).join(' ')+'</div></div></div>'
+   +'<div class="stay"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 L16 5 L28 15 V27 H4 Z" class="fp t"/><rect x="13" y="17" width="7" height="10" rx="2" class="fc t"/></svg><span>'+esc(d.stay)+'</span></div>'
+   +(d.note?'<div class="stay" style="background:var(--yellow-l)"><span>'+esc(d.note)+'</span></div>':'')
+   +'<ol class="timeline">'+d.items.map(itemHTML).join('')+'</ol>'
+   +ideasHTML(d)
+   +'<div class="day-nav">'
+   +(prev?'<button class="btn paper" type="button" data-go="'+(i-1)+'">← '+prev.md+'</button>':'<span></span>')
+   +(next?'<button class="btn" type="button" data-go="'+(i+1)+'">'+next.md+' →</button>':'<span></span>')
+   +'</div></article>';
+  if(scroll){
+    var r=panel.getBoundingClientRect();
+    if(r.top<150||r.top>window.innerHeight*0.7){
+      var y=window.scrollY+r.top-150;
+      window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
+    }
+  }
+}
+tabsEl.addEventListener('click',function(e){var b=e.target.closest('.tab');if(b)renderDay(+b.dataset.i,true)});
+tabsEl.addEventListener('keydown',function(e){
+  if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
+  e.preventDefault();var n=cur+(e.key==='ArrowRight'?1:-1);
+  if(n<0||n>=DAYS.length)return;renderDay(n,false);var t=$('#tab-'+n);if(t)t.focus();
+});
+panel.addEventListener('click',function(e){
+  var g=e.target.closest('[data-go]');if(g){renderDay(+g.dataset.go,true);return}
+  var id=e.target.closest('[data-idea]');
+  if(id){var k=id.dataset.idea;state.ideas[k]=!state.ideas[k];save();
+    id.setAttribute('aria-pressed',String(!!state.ideas[k]));
+    id.querySelector('.want').textContent=state.ideas[k]?'想去 ♥':'想去？';}
+});
+/* swipe between days */
+(function(){
+  var sx=0,sy=0;
+  panel.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  panel.addEventListener('touchend',function(e){
+    var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
+    if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*2.2){
+      var n=cur+(dx<0?1:-1);if(n>=0&&n<DAYS.length)renderDay(n,true);
+    }
+  },{passive:true});
+})();
+var startDay=DAYS.findIndex(function(d){return d.date===todayStr});
+renderDay(startDay>=0?startDay:0,false);
+
+/* ---------- checklists ---------- */
+var TODOS=[
+ {id:'t-pick',text:'決定 4/8 要去哪裡（直島／吉備路／休息日）',hint:'4/8'},
+ {id:'t-hotel',text:'聯絡岡山飯店，確認自助入住方式',hint:'4/3 前'},
+ {id:'t-car',text:'預約 4/10 租車，確認取車與還車地點、時間',hint:'越早越好'},
+ {id:'t-lic',text:'辦理台灣駕照日文譯本（自駕必備）',hint:'出發前'},
+ {id:'t-vjw',text:'完成 Visit Japan Web 填寫（入境審查與海關 QR Code）',hint:'出發前'},
+ {id:'t-sakura',text:'查姬路城、後樂園、須磨浦公園的櫻花開花狀況',hint:'出發前一週'},
+ {id:'t-shin',text:'決定 4/9 岡山 → 新神戶的新幹線班次',hint:'4/9'},
+ {id:'t-park',text:'決定車子 4/10 要不要停飯店過夜（一晚約 ¥2,500，無法預約）',hint:'4/10'},
+ {id:'t-sim',text:'訂 eSIM 或確認電信漫遊方案',hint:''},
+ {id:'t-ic',text:'準備 IC 卡（ICOCA 或 Suica，手機或實體皆可）',hint:''}
+];
+var PREP=[
+ {g:'證件與錢',c:'coral',items:[
+  {id:'p-pass',text:'護照（確認效期，影本另放一份）'},
+  {id:'p-tix',text:'電子機票與登機資訊（截圖存手機）'},
+  {id:'p-lic',text:'駕照正本＋日文譯本（自駕必帶，三件配套）'},
+  {id:'p-yen',text:'日幣現金'},
+  {id:'p-card',text:'信用卡／金融卡（確認海外刷卡與提款已開通）'},
+  {id:'p-ins',text:'旅平險或旅遊不便險保單'}]},
+ {g:'手機與電子',c:'sky',items:[
+  {id:'p-phone',text:'手機、充電線、充電器'},
+  {id:'p-bank',text:'行動電源（隨身帶，不可託運）'},
+  {id:'p-sim',text:'eSIM／SIM 卡已設定好'},
+  {id:'p-map',text:'Google 地圖離線下載（姬路、岡山、神戶）'},
+  {id:'p-plug',text:'日本插座與台灣相同，通常不需轉接頭'}]},
+ {g:'衣物與日用',c:'green',items:[
+  {id:'p-coat',text:'薄外套，4 月早晚偏涼，用洋蔥式穿法'},
+  {id:'p-shoe',text:'好走的鞋（每天走很多路）'},
+  {id:'p-rain',text:'折疊傘或輕便雨衣'},
+  {id:'p-med',text:'常備藥、OK 繃、腸胃藥'},
+  {id:'p-bag',text:'折疊購物袋、小洗衣袋（岡山住處有洗衣機，衣服可少帶）'}]},
+ {g:'自駕專用（4/10）',c:'yellow',items:[
+  {id:'p-rent',text:'租車確認信或預約編號'},
+  {id:'p-navi',text:'手機架、導航已設好目的地'},
+  {id:'p-etc',text:'確認租車是否含 ETC 卡與停車費說明'}]},
+ {g:'出發當天',c:'coral',items:[
+  {id:'p-web',text:'線上報到、選好座位'},
+  {id:'p-bag2',text:'行李重量確認（含回程要放伴手禮）'},
+  {id:'p-last',text:'出門前檢查：護照、手機、錢包、鑰匙'},
+  {id:'p-home',text:'關瓦斯、關電器、倒垃圾'}]}
+];
+
+function rowHTML(it,color,del){
+  var on=!!state.checks[it.id];
+  return '<label class="chk" style="--c:var(--'+color+')"><input type="checkbox" data-id="'+esc(it.id)+'"'+(on?' checked':'')+'><span class="box"></span>'
+   +'<span class="txt">'+esc(it.text)+(it.hint?'<span class="hint">'+esc(it.hint)+'</span>':'')+'</span>'
+   +(del?'<button type="button" class="del" data-del="'+esc(it.id)+'" aria-label="刪除這一項">×</button>':'')+'</label>';
+}
+function progress(ids,barId,countId){
+  var n=ids.length,c=ids.filter(function(id){return state.checks[id]}).length;
+  var bar=$(barId);bar.style.width=(n?Math.round(c/n*100):0)+'%';bar.classList.toggle('has',c>0);
+  $(countId).textContent=c+'/'+n;
+}
+function todoIds(){return TODOS.map(function(t){return t.id}).concat(state.custom.map(function(t){return t.id}))}
+function prepIds(){var a=[];PREP.forEach(function(g){g.items.forEach(function(i){a.push(i.id)})});return a}
+function renderTodo(){
+  $('#todo-list').innerHTML=TODOS.map(function(t){return rowHTML(t,'coral',false)}).join('')
+    +state.custom.map(function(t){return rowHTML({id:t.id,text:t.text},'coral',true)}).join('');
+  progress(todoIds(),'#todo-bar','#todo-count');
+}
+function renderPrep(){
+  $('#prep-list').innerHTML=PREP.map(function(g){
+    return '<div class="grp"><span class="grp-title" style="--c:var(--'+g.c+')">'+esc(g.g)+'</span>'+g.items.map(function(i){return rowHTML(i,g.c,false)}).join('')+'</div>';
+  }).join('');
+  progress(prepIds(),'#prep-bar','#prep-count');
+}
+function onCheck(e){
+  var cb=e.target.closest('input[type=checkbox][data-id]');if(!cb)return;
+  if(cb.checked)state.checks[cb.dataset.id]=true;else delete state.checks[cb.dataset.id];
+  save();progress(todoIds(),'#todo-bar','#todo-count');progress(prepIds(),'#prep-bar','#prep-count');
+}
+$('#todo-list').addEventListener('change',onCheck);
+$('#prep-list').addEventListener('change',onCheck);
+$('#todo-list').addEventListener('click',function(e){
+  var d=e.target.closest('[data-del]');if(!d)return;e.preventDefault();
+  var id=d.dataset.del;state.custom=state.custom.filter(function(t){return t.id!==id});delete state.checks[id];save();renderTodo();
+});
+$('#todo-add').addEventListener('submit',function(e){
+  e.preventDefault();var inp=$('#todo-input'),v=inp.value.trim();if(!v)return;
+  state.custom.push({id:'c'+Date.now().toString(36),text:v});inp.value='';save();renderTodo();
+});
+function twoStep(btn,ids,rerender){
+  var armed=false,timer=null;
+  btn.addEventListener('click',function(){
+    if(!armed){armed=true;btn.textContent='再按一次確認清除';btn.classList.remove('paper');btn.classList.add('coral');
+      timer=setTimeout(reset,3500);return}
+    ids().forEach(function(id){delete state.checks[id]});save();rerender();reset();
+  });
+  function reset(){armed=false;clearTimeout(timer);btn.textContent='清除打勾';btn.classList.remove('coral');btn.classList.add('paper')}
+}
+twoStep($('#todo-reset'),todoIds,renderTodo);
+twoStep($('#prep-reset'),prepIds,renderPrep);
+renderTodo();renderPrep();
+
+/* ---------- copy address ---------- */
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-copy]');if(!b)return;
+  var txt=$(b.dataset.copy).textContent.replace(/^〒\S+\s*/,'');
+  var done=function(){var o=b.textContent;b.textContent='已複製';setTimeout(function(){b.textContent=o},1400)};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,fallback)}else fallback();
+  function fallback(){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(_){}document.body.removeChild(ta)}
+});
+
+/* ---------- countdown ---------- */
+var T0=new Date('2027-04-06T08:15:00+08:00').getTime(),T1=new Date('2027-04-11T15:30:00+08:00').getTime();
+function pad(n){return n<10?'0'+n:String(n)}
+function tick(){
+  var now=Date.now(),box=$('#cd'),msg=$('#cd-msg'),lab=$('#cd-label');
+  if(now<T0){
+    var s=Math.floor((T0-now)/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),sec=s%60;
+    $('#cd-d').textContent=d;$('#cd-h').textContent=pad(h);$('#cd-m').textContent=pad(m);$('#cd-s').textContent=pad(sec);
+    box.hidden=false;lab.textContent='距離起飛還有';
+    msg.textContent=d>=1?'再 '+d+' 天，就要出發囉！':'今天就是出發日！';
+  }else if(now<T1){
+    box.hidden=true;lab.textContent='旅程進行中';
+    var day=Math.min(6,Math.floor((now-T0)/86400000)+1);
+    msg.textContent='今天是第 '+day+' 天，好好享受！';
+  }else{
+    box.hidden=true;lab.textContent='旅程結束';msg.textContent='歡迎回家，期待下一趟。';
+  }
+}
+tick();setInterval(tick,1000);
+
+/* ---------- nav scroll spy ---------- */
+var ids=['home','flight','itinerary','stay','todo','prep'],links=$$('#links a');
+function setActive(id){
+  links.forEach(function(a){
+    var on=a.getAttribute('href')==='#'+id;
+    if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}
+  });
+  var a=links.filter(function(x){return x.getAttribute('aria-current')})[0];
+  if(a&&a.scrollIntoView){var c=$('#links');if(c.scrollWidth>c.clientWidth){c.scrollTo({left:a.offsetLeft-c.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}}
+}
+var lastId='';
+function spy(){
+  var y=window.scrollY+window.innerHeight*0.38,best=ids[0];
+  ids.forEach(function(id){var el=document.getElementById(id);if(el&&el.offsetTop<=y)best=id});
+  if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)best=ids[ids.length-1];
+  if(best!==lastId){lastId=best;setActive(best)}
+}
+window.addEventListener('scroll',spy,{passive:true});window.addEventListener('resize',spy);spy();
+})();
+</script>
+</body>
+</html>
